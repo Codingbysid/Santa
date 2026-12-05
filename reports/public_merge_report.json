@@ -1,0 +1,5299 @@
+{
+  "A_local_score": 191998,
+  "B_sources": [
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/anneal_by_size.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/anneal_by_size.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['bucket', 'runs', 'shorter']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/families.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/families.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['id', 'fam']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/frontier_20nov.csv",
+      "n_rows": 1000,
+      "n_valid": 1000,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 1000,
+      "score_if_complete": 135916,
+      "quarantine": [],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/frontier_22nov.csv",
+      "n_rows": 1000,
+      "n_valid": 1000,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 1000,
+      "score_if_complete": 132236,
+      "quarantine": [],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/history.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/history.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['minutes', 'label', 'total']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/our_notebooks_lb.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/our_notebooks_lb.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['time_kst', 'lb']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/our_programs.csv",
+      "n_rows": 1000,
+      "n_valid": 1000,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 1000,
+      "score_if_complete": 125190,
+      "quarantine": [],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/public_frontier.csv",
+      "n_rows": 1000,
+      "n_valid": 1000,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 1000,
+      "score_if_complete": 125190,
+      "quarantine": [],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/public_history.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/public_history.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['minutes', 'total']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/public_history_ts.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/public_history_ts.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['time_kst', 'total']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/race.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/race.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['time_kst', 'frontier', 'best_single', 'ours']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/regcheck.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/regcheck.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['puzzle', 'length', 'checks', 'failed']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "goodpjw2008",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/search_stats.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/search_stats.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['pass', 'gain', 'hours', 'runs']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "ishankarnick",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/ishankarnick/sources.csv",
+      "n_rows": 0,
+      "n_valid": 0,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 0,
+      "score_if_complete": null,
+      "quarantine": [
+        {
+          "source_file": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/ishankarnick/sources.csv",
+          "puzzle_id": "*",
+          "reason": "unrecognized header ['id', 'instructions', 'source']"
+        }
+      ],
+      "quarantine_truncated": false
+    },
+    {
+      "name": "ishankarnick",
+      "path": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/ishankarnick/submission.csv",
+      "n_rows": 1000,
+      "n_valid": 1000,
+      "n_invalid": 0,
+      "n_unknown_id": 0,
+      "n_dup_id_in_file": 0,
+      "coverage": 1000,
+      "score_if_complete": 125190,
+      "quarantine": [],
+      "quarantine_truncated": false
+    }
+  ],
+  "C_merge_summary": {
+    "n_merged": 1000,
+    "n_expected": 1000,
+    "missing": [],
+    "complete": true,
+    "merged_score_partial": 125190,
+    "merged_score_if_complete": 125190,
+    "winners_by_source_prefix": {
+      "goodpjw2008": 984,
+      "incumbent": 16
+    }
+  },
+  "D_public_better_puzzles": 984,
+  "D_public_ops_saved": 66808,
+  "download_meta": {
+    "attempted_utc": "2026-12-05T08:53:59.365275+00:00",
+    "sources": [
+      {
+        "slug": "goodpjw2008/santa-2026-dag-lns-programs",
+        "url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+        "dir": "data/public/goodpjw2008",
+        "license_note": "Upstream NOTICE claims Apache-2.0 for Triwalk; verify CSV assets independently.",
+        "download_ok": false,
+        "message": "Kaggle credentials missing (/Users/siddharthgupta/.kaggle/kaggle.json absent; KAGGLE_USERNAME/KEY unset)",
+        "dest": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008"
+      },
+      {
+        "slug": "ishankarnick/santa-2026-frontier-programs",
+        "url": "https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs",
+        "dir": "data/public/ishankarnick",
+        "license_note": "Verify dataset license on Kaggle page before redistributing.",
+        "download_ok": false,
+        "message": "Kaggle credentials missing (/Users/siddharthgupta/.kaggle/kaggle.json absent; KAGGLE_USERNAME/KEY unset)",
+        "dest": "/Users/siddharthgupta/Downloads/Documents/santa/data/public/ishankarnick"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "id": "scored_0001",
+      "length": 216,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0002",
+      "length": 230,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0003",
+      "length": 182,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0004",
+      "length": 200,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0005",
+      "length": 46,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0006",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0007",
+      "length": 127,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0008",
+      "length": 102,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0009",
+      "length": 28,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0010",
+      "length": 170,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0011",
+      "length": 104,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0012",
+      "length": 169,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0013",
+      "length": 165,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0014",
+      "length": 24,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0015",
+      "length": 205,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0016",
+      "length": 120,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0017",
+      "length": 105,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0018",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0019",
+      "length": 22,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0020",
+      "length": 230,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0021",
+      "length": 36,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0022",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0023",
+      "length": 152,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0024",
+      "length": 28,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0025",
+      "length": 114,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0026",
+      "length": 172,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0027",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0028",
+      "length": 117,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0029",
+      "length": 34,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0030",
+      "length": 176,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0031",
+      "length": 233,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0032",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0033",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0034",
+      "length": 163,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0035",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0036",
+      "length": 215,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0037",
+      "length": 187,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0038",
+      "length": 136,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0039",
+      "length": 102,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0040",
+      "length": 164,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0041",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0042",
+      "length": 154,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0043",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0044",
+      "length": 71,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0045",
+      "length": 151,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0046",
+      "length": 27,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0047",
+      "length": 158,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0048",
+      "length": 129,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0049",
+      "length": 144,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0050",
+      "length": 26,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0051",
+      "length": 260,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0052",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0053",
+      "length": 107,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0054",
+      "length": 173,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0055",
+      "length": 73,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0056",
+      "length": 24,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0057",
+      "length": 202,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0058",
+      "length": 248,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0059",
+      "length": 128,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0060",
+      "length": 241,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0061",
+      "length": 4,
+      "source": "incumbent:base"
+    },
+    {
+      "id": "scored_0062",
+      "length": 139,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0063",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0064",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0065",
+      "length": 34,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0066",
+      "length": 36,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0067",
+      "length": 248,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0068",
+      "length": 114,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0069",
+      "length": 262,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0070",
+      "length": 113,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0071",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0072",
+      "length": 99,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0073",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0074",
+      "length": 198,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0075",
+      "length": 242,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0076",
+      "length": 135,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0077",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0078",
+      "length": 98,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0079",
+      "length": 128,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0080",
+      "length": 139,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0081",
+      "length": 110,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0082",
+      "length": 92,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0083",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0084",
+      "length": 37,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0085",
+      "length": 85,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0086",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0087",
+      "length": 232,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0088",
+      "length": 189,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0089",
+      "length": 104,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0090",
+      "length": 165,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0091",
+      "length": 23,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0092",
+      "length": 33,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0093",
+      "length": 96,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0094",
+      "length": 237,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0095",
+      "length": 31,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0096",
+      "length": 164,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0097",
+      "length": 86,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0098",
+      "length": 175,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0099",
+      "length": 118,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0100",
+      "length": 116,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0101",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0102",
+      "length": 112,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0103",
+      "length": 38,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0104",
+      "length": 216,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0105",
+      "length": 141,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0106",
+      "length": 203,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0107",
+      "length": 230,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0108",
+      "length": 173,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0109",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0110",
+      "length": 154,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0111",
+      "length": 190,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0112",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0113",
+      "length": 26,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0114",
+      "length": 158,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0115",
+      "length": 196,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0116",
+      "length": 80,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0117",
+      "length": 183,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0118",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0119",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0120",
+      "length": 175,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0121",
+      "length": 42,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0122",
+      "length": 149,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0123",
+      "length": 203,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0124",
+      "length": 24,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0125",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0126",
+      "length": 4,
+      "source": "incumbent:diff"
+    },
+    {
+      "id": "scored_0127",
+      "length": 95,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0128",
+      "length": 98,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0129",
+      "length": 255,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0130",
+      "length": 22,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0131",
+      "length": 87,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0132",
+      "length": 91,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0133",
+      "length": 198,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0134",
+      "length": 26,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0135",
+      "length": 85,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0136",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0137",
+      "length": 48,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0138",
+      "length": 86,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0139",
+      "length": 168,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0140",
+      "length": 149,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0141",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0142",
+      "length": 105,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0143",
+      "length": 112,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0144",
+      "length": 104,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0145",
+      "length": 208,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0146",
+      "length": 249,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0147",
+      "length": 87,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0148",
+      "length": 157,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0149",
+      "length": 16,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0150",
+      "length": 157,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0151",
+      "length": 26,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0152",
+      "length": 103,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0153",
+      "length": 91,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0154",
+      "length": 152,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0155",
+      "length": 211,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0156",
+      "length": 109,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0157",
+      "length": 148,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0158",
+      "length": 138,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0159",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0160",
+      "length": 172,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0161",
+      "length": 145,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0162",
+      "length": 131,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0163",
+      "length": 235,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0164",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0165",
+      "length": 229,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0166",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0167",
+      "length": 233,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0168",
+      "length": 255,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0169",
+      "length": 92,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0170",
+      "length": 200,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0171",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0172",
+      "length": 148,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0173",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0174",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0175",
+      "length": 89,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0176",
+      "length": 97,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0177",
+      "length": 103,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0178",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0179",
+      "length": 193,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0180",
+      "length": 77,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0181",
+      "length": 29,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0182",
+      "length": 118,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0183",
+      "length": 265,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0184",
+      "length": 110,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0185",
+      "length": 125,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0186",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0187",
+      "length": 85,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0188",
+      "length": 87,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0189",
+      "length": 111,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0190",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0191",
+      "length": 100,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0192",
+      "length": 111,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0193",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0194",
+      "length": 147,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0195",
+      "length": 105,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0196",
+      "length": 24,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0197",
+      "length": 104,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0198",
+      "length": 190,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0199",
+      "length": 88,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0200",
+      "length": 98,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0201",
+      "length": 137,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0202",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0203",
+      "length": 188,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0204",
+      "length": 193,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0205",
+      "length": 117,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0206",
+      "length": 145,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0207",
+      "length": 210,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0208",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0209",
+      "length": 210,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0210",
+      "length": 82,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0211",
+      "length": 37,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0212",
+      "length": 19,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0213",
+      "length": 94,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0214",
+      "length": 123,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0215",
+      "length": 152,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0216",
+      "length": 109,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0217",
+      "length": 209,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0218",
+      "length": 263,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0219",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0220",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0221",
+      "length": 34,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0222",
+      "length": 32,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0223",
+      "length": 185,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0224",
+      "length": 169,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0225",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0226",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0227",
+      "length": 109,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0228",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0229",
+      "length": 136,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0230",
+      "length": 198,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0231",
+      "length": 168,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0232",
+      "length": 152,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0233",
+      "length": 32,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0234",
+      "length": 173,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0235",
+      "length": 185,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0236",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0237",
+      "length": 29,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0238",
+      "length": 131,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0239",
+      "length": 160,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0240",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0241",
+      "length": 25,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0242",
+      "length": 150,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0243",
+      "length": 102,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0244",
+      "length": 170,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0245",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0246",
+      "length": 108,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0247",
+      "length": 104,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0248",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0249",
+      "length": 240,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0250",
+      "length": 20,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0251",
+      "length": 191,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0252",
+      "length": 61,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0253",
+      "length": 71,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0254",
+      "length": 200,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0255",
+      "length": 257,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0256",
+      "length": 77,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0257",
+      "length": 171,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0258",
+      "length": 256,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0259",
+      "length": 98,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0260",
+      "length": 81,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0261",
+      "length": 159,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0262",
+      "length": 193,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0263",
+      "length": 204,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0264",
+      "length": 192,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0265",
+      "length": 175,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0266",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0267",
+      "length": 103,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0268",
+      "length": 183,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0269",
+      "length": 258,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0270",
+      "length": 105,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0271",
+      "length": 37,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0272",
+      "length": 21,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0273",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0274",
+      "length": 129,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0275",
+      "length": 135,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0276",
+      "length": 68,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0277",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0278",
+      "length": 74,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0279",
+      "length": 244,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0280",
+      "length": 109,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0281",
+      "length": 165,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0282",
+      "length": 41,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0283",
+      "length": 200,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0284",
+      "length": 115,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0285",
+      "length": 198,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0286",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0287",
+      "length": 176,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0288",
+      "length": 117,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0289",
+      "length": 18,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0290",
+      "length": 132,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0291",
+      "length": 155,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0292",
+      "length": 46,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0293",
+      "length": 175,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0294",
+      "length": 141,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0295",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0296",
+      "length": 37,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0297",
+      "length": 110,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0298",
+      "length": 88,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0299",
+      "length": 88,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0300",
+      "length": 37,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0301",
+      "length": 4,
+      "source": "incumbent:diff"
+    },
+    {
+      "id": "scored_0302",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0303",
+      "length": 190,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0304",
+      "length": 119,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0305",
+      "length": 117,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0306",
+      "length": 245,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0307",
+      "length": 94,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0308",
+      "length": 29,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0309",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0310",
+      "length": 103,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0311",
+      "length": 96,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0312",
+      "length": 234,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0313",
+      "length": 160,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0314",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0315",
+      "length": 209,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0316",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0317",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0318",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0319",
+      "length": 200,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0320",
+      "length": 27,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0321",
+      "length": 259,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0322",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0323",
+      "length": 115,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0324",
+      "length": 157,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0325",
+      "length": 100,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0326",
+      "length": 120,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0327",
+      "length": 109,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0328",
+      "length": 197,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0329",
+      "length": 110,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0330",
+      "length": 117,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0331",
+      "length": 233,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0332",
+      "length": 132,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0333",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0334",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0335",
+      "length": 173,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0336",
+      "length": 143,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0337",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0338",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0339",
+      "length": 82,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0340",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0341",
+      "length": 112,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0342",
+      "length": 191,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0343",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0344",
+      "length": 153,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0345",
+      "length": 186,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0346",
+      "length": 162,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0347",
+      "length": 94,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0348",
+      "length": 3,
+      "source": "incumbent:base"
+    },
+    {
+      "id": "scored_0349",
+      "length": 163,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0350",
+      "length": 50,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0351",
+      "length": 144,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0352",
+      "length": 211,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0353",
+      "length": 137,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0354",
+      "length": 114,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0355",
+      "length": 103,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0356",
+      "length": 76,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0357",
+      "length": 213,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0358",
+      "length": 114,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0359",
+      "length": 102,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0360",
+      "length": 114,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0361",
+      "length": 125,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0362",
+      "length": 95,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0363",
+      "length": 142,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0364",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0365",
+      "length": 4,
+      "source": "incumbent:tiny"
+    },
+    {
+      "id": "scored_0366",
+      "length": 104,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0367",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0368",
+      "length": 28,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0369",
+      "length": 199,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0370",
+      "length": 249,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0371",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0372",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0373",
+      "length": 193,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0374",
+      "length": 193,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0375",
+      "length": 190,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0376",
+      "length": 23,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0377",
+      "length": 80,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0378",
+      "length": 78,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0379",
+      "length": 103,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0380",
+      "length": 142,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0381",
+      "length": 190,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0382",
+      "length": 130,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0383",
+      "length": 121,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0384",
+      "length": 136,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0385",
+      "length": 109,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0386",
+      "length": 171,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0387",
+      "length": 23,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0388",
+      "length": 18,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0389",
+      "length": 164,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0390",
+      "length": 89,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0391",
+      "length": 183,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0392",
+      "length": 93,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0393",
+      "length": 23,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0394",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0395",
+      "length": 79,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0396",
+      "length": 33,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0397",
+      "length": 172,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0398",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0399",
+      "length": 21,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0400",
+      "length": 210,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0401",
+      "length": 24,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0402",
+      "length": 82,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0403",
+      "length": 207,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0404",
+      "length": 94,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0405",
+      "length": 259,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0406",
+      "length": 111,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0407",
+      "length": 149,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0408",
+      "length": 147,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0409",
+      "length": 21,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0410",
+      "length": 170,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0411",
+      "length": 167,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0412",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0413",
+      "length": 142,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0414",
+      "length": 103,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0415",
+      "length": 144,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0416",
+      "length": 122,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0417",
+      "length": 160,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0418",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0419",
+      "length": 22,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0420",
+      "length": 119,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0421",
+      "length": 109,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0422",
+      "length": 156,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0423",
+      "length": 82,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0424",
+      "length": 196,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0425",
+      "length": 22,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0426",
+      "length": 133,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0427",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0428",
+      "length": 186,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0429",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0430",
+      "length": 81,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0431",
+      "length": 75,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0432",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0433",
+      "length": 117,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0434",
+      "length": 96,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0435",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0436",
+      "length": 105,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0437",
+      "length": 121,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0438",
+      "length": 174,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0439",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0440",
+      "length": 171,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0441",
+      "length": 158,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0442",
+      "length": 161,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0443",
+      "length": 27,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0444",
+      "length": 229,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0445",
+      "length": 217,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0446",
+      "length": 234,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0447",
+      "length": 210,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0448",
+      "length": 194,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0449",
+      "length": 84,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0450",
+      "length": 259,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0451",
+      "length": 104,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0452",
+      "length": 192,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0453",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0454",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0455",
+      "length": 25,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0456",
+      "length": 102,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0457",
+      "length": 109,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0458",
+      "length": 137,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0459",
+      "length": 78,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0460",
+      "length": 154,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0461",
+      "length": 28,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0462",
+      "length": 104,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0463",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0464",
+      "length": 71,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0465",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0466",
+      "length": 169,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0467",
+      "length": 85,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0468",
+      "length": 143,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0469",
+      "length": 78,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0470",
+      "length": 240,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0471",
+      "length": 89,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0472",
+      "length": 21,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0473",
+      "length": 24,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0474",
+      "length": 79,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0475",
+      "length": 176,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0476",
+      "length": 190,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0477",
+      "length": 125,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0478",
+      "length": 75,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0479",
+      "length": 104,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0480",
+      "length": 134,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0481",
+      "length": 172,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0482",
+      "length": 170,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0483",
+      "length": 159,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0484",
+      "length": 114,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0485",
+      "length": 2,
+      "source": "incumbent:base"
+    },
+    {
+      "id": "scored_0486",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0487",
+      "length": 25,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0488",
+      "length": 121,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0489",
+      "length": 133,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0490",
+      "length": 4,
+      "source": "incumbent:tiny"
+    },
+    {
+      "id": "scored_0491",
+      "length": 171,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0492",
+      "length": 31,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0493",
+      "length": 211,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0494",
+      "length": 199,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0495",
+      "length": 94,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0496",
+      "length": 104,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0497",
+      "length": 162,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0498",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0499",
+      "length": 109,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0500",
+      "length": 75,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0501",
+      "length": 107,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0502",
+      "length": 154,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0503",
+      "length": 76,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0504",
+      "length": 165,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0505",
+      "length": 103,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0506",
+      "length": 103,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0507",
+      "length": 156,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0508",
+      "length": 182,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0509",
+      "length": 114,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0510",
+      "length": 81,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0511",
+      "length": 228,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0512",
+      "length": 117,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0513",
+      "length": 134,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0514",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0515",
+      "length": 26,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0516",
+      "length": 141,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0517",
+      "length": 128,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0518",
+      "length": 176,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0519",
+      "length": 81,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0520",
+      "length": 162,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0521",
+      "length": 110,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0522",
+      "length": 80,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0523",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0524",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0525",
+      "length": 98,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0526",
+      "length": 199,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0527",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0528",
+      "length": 122,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0529",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0530",
+      "length": 147,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0531",
+      "length": 174,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0532",
+      "length": 72,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0533",
+      "length": 102,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0534",
+      "length": 104,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0535",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0536",
+      "length": 230,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0537",
+      "length": 2,
+      "source": "incumbent:base"
+    },
+    {
+      "id": "scored_0538",
+      "length": 161,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0539",
+      "length": 83,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0540",
+      "length": 159,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0541",
+      "length": 49,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0542",
+      "length": 96,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0543",
+      "length": 89,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0544",
+      "length": 162,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0545",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0546",
+      "length": 137,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0547",
+      "length": 98,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0548",
+      "length": 33,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0549",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0550",
+      "length": 87,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0551",
+      "length": 165,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0552",
+      "length": 208,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0553",
+      "length": 123,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0554",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0555",
+      "length": 103,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0556",
+      "length": 25,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0557",
+      "length": 101,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0558",
+      "length": 104,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0559",
+      "length": 31,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0560",
+      "length": 31,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0561",
+      "length": 88,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0562",
+      "length": 82,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0563",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0564",
+      "length": 24,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0565",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0566",
+      "length": 21,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0567",
+      "length": 95,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0568",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0569",
+      "length": 110,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0570",
+      "length": 77,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0571",
+      "length": 173,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0572",
+      "length": 213,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0573",
+      "length": 171,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0574",
+      "length": 93,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0575",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0576",
+      "length": 153,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0577",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0578",
+      "length": 96,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0579",
+      "length": 156,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0580",
+      "length": 205,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0581",
+      "length": 239,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0582",
+      "length": 155,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0583",
+      "length": 30,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0584",
+      "length": 41,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0585",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0586",
+      "length": 78,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0587",
+      "length": 138,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0588",
+      "length": 126,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0589",
+      "length": 77,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0590",
+      "length": 106,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0591",
+      "length": 111,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0592",
+      "length": 186,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0593",
+      "length": 217,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0594",
+      "length": 202,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0595",
+      "length": 93,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0596",
+      "length": 92,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0597",
+      "length": 3,
+      "source": "incumbent:diff"
+    },
+    {
+      "id": "scored_0598",
+      "length": 74,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0599",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0600",
+      "length": 3,
+      "source": "incumbent:base"
+    },
+    {
+      "id": "scored_0601",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0602",
+      "length": 91,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0603",
+      "length": 115,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0604",
+      "length": 104,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0605",
+      "length": 149,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0606",
+      "length": 147,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0607",
+      "length": 102,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0608",
+      "length": 140,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0609",
+      "length": 137,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0610",
+      "length": 252,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0611",
+      "length": 26,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0612",
+      "length": 244,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0613",
+      "length": 89,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0614",
+      "length": 19,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0615",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0616",
+      "length": 111,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0617",
+      "length": 90,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0618",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0619",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0620",
+      "length": 31,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0621",
+      "length": 160,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0622",
+      "length": 154,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0623",
+      "length": 71,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0624",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0625",
+      "length": 86,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0626",
+      "length": 149,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0627",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0628",
+      "length": 196,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0629",
+      "length": 141,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0630",
+      "length": 25,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0631",
+      "length": 102,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0632",
+      "length": 171,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0633",
+      "length": 155,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0634",
+      "length": 157,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0635",
+      "length": 32,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0636",
+      "length": 235,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0637",
+      "length": 28,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0638",
+      "length": 249,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0639",
+      "length": 98,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0640",
+      "length": 187,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0641",
+      "length": 102,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0642",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0643",
+      "length": 120,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0644",
+      "length": 131,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0645",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0646",
+      "length": 121,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0647",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0648",
+      "length": 89,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0649",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0650",
+      "length": 26,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0651",
+      "length": 119,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0652",
+      "length": 87,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0653",
+      "length": 128,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0654",
+      "length": 30,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0655",
+      "length": 240,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0656",
+      "length": 30,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0657",
+      "length": 87,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0658",
+      "length": 158,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0659",
+      "length": 78,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0660",
+      "length": 161,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0661",
+      "length": 212,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0662",
+      "length": 154,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0663",
+      "length": 168,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0664",
+      "length": 197,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0665",
+      "length": 84,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0666",
+      "length": 138,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0667",
+      "length": 116,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0668",
+      "length": 99,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0669",
+      "length": 107,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0670",
+      "length": 162,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0671",
+      "length": 169,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0672",
+      "length": 51,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0673",
+      "length": 154,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0674",
+      "length": 101,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0675",
+      "length": 112,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0676",
+      "length": 6,
+      "source": "incumbent:base"
+    },
+    {
+      "id": "scored_0677",
+      "length": 213,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0678",
+      "length": 151,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0679",
+      "length": 102,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0680",
+      "length": 178,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0681",
+      "length": 179,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0682",
+      "length": 248,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0683",
+      "length": 116,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0684",
+      "length": 93,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0685",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0686",
+      "length": 85,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0687",
+      "length": 214,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0688",
+      "length": 149,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0689",
+      "length": 171,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0690",
+      "length": 247,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0691",
+      "length": 119,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0692",
+      "length": 185,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0693",
+      "length": 117,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0694",
+      "length": 145,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0695",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0696",
+      "length": 71,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0697",
+      "length": 93,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0698",
+      "length": 203,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0699",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0700",
+      "length": 157,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0701",
+      "length": 26,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0702",
+      "length": 198,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0703",
+      "length": 160,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0704",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0705",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0706",
+      "length": 167,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0707",
+      "length": 79,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0708",
+      "length": 140,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0709",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0710",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0711",
+      "length": 20,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0712",
+      "length": 168,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0713",
+      "length": 90,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0714",
+      "length": 135,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0715",
+      "length": 116,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0716",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0717",
+      "length": 105,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0718",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0719",
+      "length": 239,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0720",
+      "length": 29,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0721",
+      "length": 4,
+      "source": "incumbent:diff"
+    },
+    {
+      "id": "scored_0722",
+      "length": 114,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0723",
+      "length": 86,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0724",
+      "length": 154,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0725",
+      "length": 197,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0726",
+      "length": 139,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0727",
+      "length": 72,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0728",
+      "length": 238,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0729",
+      "length": 261,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0730",
+      "length": 104,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0731",
+      "length": 119,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0732",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0733",
+      "length": 91,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0734",
+      "length": 132,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0735",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0736",
+      "length": 108,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0737",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0738",
+      "length": 96,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0739",
+      "length": 139,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0740",
+      "length": 117,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0741",
+      "length": 113,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0742",
+      "length": 167,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0743",
+      "length": 93,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0744",
+      "length": 262,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0745",
+      "length": 168,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0746",
+      "length": 112,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0747",
+      "length": 138,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0748",
+      "length": 213,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0749",
+      "length": 81,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0750",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0751",
+      "length": 189,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0752",
+      "length": 87,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0753",
+      "length": 83,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0754",
+      "length": 158,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0755",
+      "length": 91,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0756",
+      "length": 138,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0757",
+      "length": 120,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0758",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0759",
+      "length": 167,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0760",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0761",
+      "length": 87,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0762",
+      "length": 252,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0763",
+      "length": 87,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0764",
+      "length": 183,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0765",
+      "length": 172,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0766",
+      "length": 198,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0767",
+      "length": 100,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0768",
+      "length": 92,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0769",
+      "length": 95,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0770",
+      "length": 109,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0771",
+      "length": 242,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0772",
+      "length": 105,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0773",
+      "length": 39,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0774",
+      "length": 259,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0775",
+      "length": 111,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0776",
+      "length": 206,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0777",
+      "length": 34,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0778",
+      "length": 109,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0779",
+      "length": 111,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0780",
+      "length": 243,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0781",
+      "length": 228,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0782",
+      "length": 141,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0783",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0784",
+      "length": 208,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0785",
+      "length": 94,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0786",
+      "length": 230,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0787",
+      "length": 89,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0788",
+      "length": 203,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0789",
+      "length": 117,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0790",
+      "length": 194,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0791",
+      "length": 117,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0792",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0793",
+      "length": 189,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0794",
+      "length": 114,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0795",
+      "length": 171,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0796",
+      "length": 207,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0797",
+      "length": 71,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0798",
+      "length": 2,
+      "source": "incumbent:base"
+    },
+    {
+      "id": "scored_0799",
+      "length": 218,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0800",
+      "length": 70,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0801",
+      "length": 90,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0802",
+      "length": 159,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0803",
+      "length": 112,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0804",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0805",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0806",
+      "length": 81,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0807",
+      "length": 112,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0808",
+      "length": 232,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0809",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0810",
+      "length": 29,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0811",
+      "length": 78,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0812",
+      "length": 92,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0813",
+      "length": 206,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0814",
+      "length": 116,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0815",
+      "length": 186,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0816",
+      "length": 94,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0817",
+      "length": 152,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0818",
+      "length": 21,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0819",
+      "length": 196,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0820",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0821",
+      "length": 89,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0822",
+      "length": 30,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0823",
+      "length": 121,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0824",
+      "length": 114,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0825",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0826",
+      "length": 187,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0827",
+      "length": 167,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0828",
+      "length": 31,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0829",
+      "length": 160,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0830",
+      "length": 91,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0831",
+      "length": 83,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0832",
+      "length": 170,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0833",
+      "length": 105,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0834",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0835",
+      "length": 98,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0836",
+      "length": 173,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0837",
+      "length": 210,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0838",
+      "length": 133,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0839",
+      "length": 160,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0840",
+      "length": 214,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0841",
+      "length": 114,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0842",
+      "length": 25,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0843",
+      "length": 134,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0844",
+      "length": 242,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0845",
+      "length": 203,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0846",
+      "length": 87,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0847",
+      "length": 162,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0848",
+      "length": 236,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0849",
+      "length": 175,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0850",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0851",
+      "length": 26,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0852",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0853",
+      "length": 164,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0854",
+      "length": 151,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0855",
+      "length": 61,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0856",
+      "length": 204,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0857",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0858",
+      "length": 32,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0859",
+      "length": 207,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0860",
+      "length": 133,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0861",
+      "length": 147,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0862",
+      "length": 104,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0863",
+      "length": 30,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0864",
+      "length": 167,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0865",
+      "length": 219,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0866",
+      "length": 25,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0867",
+      "length": 83,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0868",
+      "length": 28,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0869",
+      "length": 100,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0870",
+      "length": 187,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0871",
+      "length": 99,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0872",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0873",
+      "length": 34,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0874",
+      "length": 27,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0875",
+      "length": 153,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0876",
+      "length": 185,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0877",
+      "length": 50,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0878",
+      "length": 143,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0879",
+      "length": 96,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0880",
+      "length": 32,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0881",
+      "length": 78,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0882",
+      "length": 23,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0883",
+      "length": 7,
+      "source": "incumbent:base"
+    },
+    {
+      "id": "scored_0884",
+      "length": 96,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0885",
+      "length": 150,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0886",
+      "length": 116,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0887",
+      "length": 3,
+      "source": "incumbent:tiny"
+    },
+    {
+      "id": "scored_0888",
+      "length": 111,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0889",
+      "length": 97,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0890",
+      "length": 80,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0891",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0892",
+      "length": 16,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0893",
+      "length": 110,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0894",
+      "length": 105,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0895",
+      "length": 106,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0896",
+      "length": 127,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0897",
+      "length": 33,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0898",
+      "length": 75,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0899",
+      "length": 197,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0900",
+      "length": 152,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0901",
+      "length": 17,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0902",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0903",
+      "length": 142,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0904",
+      "length": 106,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0905",
+      "length": 217,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0906",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0907",
+      "length": 103,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0908",
+      "length": 28,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0909",
+      "length": 111,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0910",
+      "length": 30,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0911",
+      "length": 75,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0912",
+      "length": 198,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0913",
+      "length": 25,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0914",
+      "length": 35,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0915",
+      "length": 175,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0916",
+      "length": 209,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0917",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0918",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0919",
+      "length": 117,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0920",
+      "length": 131,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0921",
+      "length": 153,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0922",
+      "length": 21,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0923",
+      "length": 135,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0924",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0925",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0926",
+      "length": 20,
+      "source": "goodpjw2008:frontier_20nov.csv"
+    },
+    {
+      "id": "scored_0927",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0928",
+      "length": 28,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0929",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0930",
+      "length": 76,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0931",
+      "length": 2,
+      "source": "incumbent:diff"
+    },
+    {
+      "id": "scored_0932",
+      "length": 202,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0933",
+      "length": 110,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0934",
+      "length": 135,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0935",
+      "length": 156,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0936",
+      "length": 136,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0937",
+      "length": 24,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0938",
+      "length": 99,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0939",
+      "length": 207,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0940",
+      "length": 112,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0941",
+      "length": 214,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0942",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0943",
+      "length": 81,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0944",
+      "length": 192,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0945",
+      "length": 28,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0946",
+      "length": 201,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0947",
+      "length": 83,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0948",
+      "length": 114,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0949",
+      "length": 78,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0950",
+      "length": 107,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0951",
+      "length": 81,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0952",
+      "length": 200,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0953",
+      "length": 168,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0954",
+      "length": 70,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0955",
+      "length": 77,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0956",
+      "length": 209,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0957",
+      "length": 26,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0958",
+      "length": 24,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0959",
+      "length": 216,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0960",
+      "length": 107,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0961",
+      "length": 101,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0962",
+      "length": 30,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0963",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0964",
+      "length": 184,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0965",
+      "length": 178,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0966",
+      "length": 78,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0967",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0968",
+      "length": 151,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0969",
+      "length": 141,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0970",
+      "length": 217,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0971",
+      "length": 17,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0972",
+      "length": 108,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0973",
+      "length": 96,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0974",
+      "length": 216,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0975",
+      "length": 102,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0976",
+      "length": 95,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0977",
+      "length": 153,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0978",
+      "length": 93,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0979",
+      "length": 162,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0980",
+      "length": 116,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0981",
+      "length": 25,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0982",
+      "length": 254,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0983",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0984",
+      "length": 113,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0985",
+      "length": 106,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0986",
+      "length": 163,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0987",
+      "length": 104,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0988",
+      "length": 110,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0989",
+      "length": 76,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0990",
+      "length": 166,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0991",
+      "length": 157,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0992",
+      "length": 245,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0993",
+      "length": 195,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0994",
+      "length": 117,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0995",
+      "length": 115,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0996",
+      "length": 104,
+      "source": "goodpjw2008:frontier_22nov.csv"
+    },
+    {
+      "id": "scored_0997",
+      "length": 102,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0998",
+      "length": 177,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_0999",
+      "length": 95,
+      "source": "goodpjw2008:our_programs.csv"
+    },
+    {
+      "id": "scored_1000",
+      "length": 218,
+      "source": "goodpjw2008:our_programs.csv"
+    }
+  ]
+}

@@ -1750,23 +1750,36 @@ void optimize_dag_lns(
 ) {
     std::unordered_set<uint64_t> tset(targets.begin(), targets.end());
 
-    for (int pass = 0; pass < 4; ++pass) {
-        bool improved_pass = false;
-        if (std::chrono::steady_clock::now() > deadline) break;
+    // Deadline-driven LNS: keep best validated incumbent separate from the working DAG.
+    // No fixed 4-improvement ceiling; stop on deadline / stagnation / work budget.
+    Dag work = dag;
+    std::vector<Inst> incumbent = best_prog;
+    int stagnant_passes = 0;
+    int improvements = 0;
+    int max_improvements = 64;
+    int max_passes = 48;
+    int work_splices = 0;
+    const int max_splices = 400;
 
-        // Collect all computed nodes with their exclusive cost, targets first then heavy internals
-        int N = static_cast<int>(dag.nodes.size());
+    for (int pass = 0; pass < max_passes; ++pass) {
+        if (std::chrono::steady_clock::now() > deadline) break;
+        if (improvements >= max_improvements) break;
+        if (stagnant_passes >= 3) break;
+
+        bool improved_pass = false;
+
+        int N = static_cast<int>(work.nodes.size());
         struct CandNode {
             int nid;
             int excl;
             bool is_target;
         };
         std::vector<CandNode> cands;
-        for (int i = dag.n_starts; i < N; ++i) {
-            bool is_t = tset.count(dag.nodes[i].val) > 0;
+        for (int i = work.n_starts; i < N; ++i) {
+            bool is_t = tset.count(work.nodes[i].val) > 0;
             int ex = 0;
             std::vector<std::pair<uint64_t, int>> av;
-            compute_excl_and_avail(dag, i, targets, ex, av);
+            compute_excl_and_avail(work, i, targets, ex, av);
             if (ex >= 2) cands.push_back({i, ex, is_t});
         }
         std::sort(cands.begin(), cands.end(), [](const CandNode &a, const CandNode &b) {
@@ -1781,16 +1794,17 @@ void optimize_dag_lns(
 
         for (const auto &cn : cands) {
             if (std::chrono::steady_clock::now() > deadline) break;
+            if (work_splices >= max_splices) break;
             if (!cn.is_target) {
-                if (cn.excl < 3 || internal_tried >= 12) continue;
+                if (cn.excl < 3 || internal_tried >= 16) continue;
                 ++internal_tried;
             }
-            if (cn.nid >= static_cast<int>(dag.nodes.size())) continue;
-            uint64_t target_val = dag.nodes[cn.nid].val;
+            if (cn.nid >= static_cast<int>(work.nodes.size())) continue;
+            uint64_t target_val = work.nodes[cn.nid].val;
 
             int excl_k = 0;
             std::vector<std::pair<uint64_t, int>> avail;
-            compute_excl_and_avail(dag, cn.nid, targets, excl_k, avail);
+            compute_excl_and_avail(work, cn.nid, targets, excl_k, avail);
             if (excl_k < 2) continue;
 
             std::vector<uint64_t> cur_tbl_basis;
@@ -1813,7 +1827,6 @@ void optimize_dag_lns(
             int depth = cn.is_target ? 3 : 2;
             bool found = eng.synth(target_val, depth, excl_k, rep);
 
-            // Check 3-op bilinear MitM & 3-term linear/affine relations
             int cap_now = found ? rep.cost() : excl_k;
             if (cap_now > 3) {
                 Expr r3;
@@ -1832,7 +1845,6 @@ void optimize_dag_lns(
                 }
             }
 
-            // Try bounded beam search only on small/medium target sub-DAGs (3 <= K <= 6)
             if (cn.is_target && excl_k >= 3 && excl_k <= 6 && (!found || rep.cost() >= excl_k - 1)) {
                 int bcap = found ? (rep.cost() - 1) : (excl_k - 1);
                 Expr brep;
@@ -1844,23 +1856,34 @@ void optimize_dag_lns(
                 }
             }
 
+            // Accept strictly cheaper exclusive recipes; commit only if full program improves.
             if (found && rep.cost() < excl_k) {
-                Dag cand_dag = dag;
+                ++work_splices;
+                Dag cand_dag = work;
                 splice_expr_into_dag(cand_dag, cn.nid, avail, rep, targets);
                 std::vector<Inst> cand_prog;
                 if (cand_dag.compile_to_program(starts, targets, vlim, n_reg, cand_prog)) {
-                    if (cand_prog.size() < best_prog.size()) {
-                        dag = std::move(cand_dag);
-                        best_prog = std::move(cand_prog);
+                    if (cand_prog.size() < incumbent.size()) {
+                        work = std::move(cand_dag);
+                        incumbent = std::move(cand_prog);
                         improved_pass = true;
-                        // Re-collect node indices cleanly on next pass after commit
+                        ++improvements;
+                        // Continue scanning remaining candidates in this pass (no early break).
+                        // Refresh indices after mutation: restart candidate loop next pass.
                         break;
                     }
                 }
             }
         }
-        if (!improved_pass) break;
+        if (improved_pass) {
+            stagnant_passes = 0;
+        } else {
+            ++stagnant_passes;
+        }
     }
+
+    dag = std::move(work);
+    best_prog = std::move(incumbent);
 }
 
 // ---------------------------------------------------------------------------

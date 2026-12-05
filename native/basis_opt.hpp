@@ -1147,13 +1147,21 @@ inline bool solve_basis_sa(
             );
             std::vector<int> nu;
             std::vector<std::pair<uint64_t, int>> nh;
-            int sc = eval_basis(nd, new_avail, 22, best_score, nu, nh);
-            if (sc < best_score) {
+            // Allow neutral moves and mild worsening of the heuristic eval so the
+            // search can escape local minima; final acceptance is still whole-program
+            // compile length below (verify_program_cpp).
+            int sc = eval_basis(nd, new_avail, 22, best_score + 32, nu, nh);
+            int delta = sc - best_score;
+            bool accept = sc < best_score;
+            if (!accept && delta == 0 && (next_rng() & 1ULL)) accept = true;
+            if (!accept && delta > 0 && delta <= 12 && (next_rng() % 5ULL) == 0) accept = true;
+            if (accept) {
                 best_score = sc;
                 best_dag = std::move(nd);
                 best_avail = std::move(new_avail);
                 best_usage = std::move(nu);
                 best_hot_r1 = std::move(nh);
+                // Continue trying further swaps in later rounds (do not freeze after one win).
                 break;
             }
         }

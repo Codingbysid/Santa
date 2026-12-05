@@ -1,0 +1,23 @@
+A. original local score: 191,998 (1000/1000)
+B. independently validated public/local sources:
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/anneal_by_size.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/families.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/frontier_20nov.csv: valid=1000 invalid=0 unknown_id=0 dups=0 score=135,916
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/frontier_22nov.csv: valid=1000 invalid=0 unknown_id=0 dups=0 score=132,236
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/history.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/our_notebooks_lb.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/our_programs.csv: valid=1000 invalid=0 unknown_id=0 dups=0 score=125,190
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/public_frontier.csv: valid=1000 invalid=0 unknown_id=0 dups=0 score=125,190
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/public_history.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/public_history_ts.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/race.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/regcheck.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/goodpjw2008/search_stats.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/ishankarnick/sources.csv: valid=0 invalid=0 unknown_id=0 dups=0 score=(partial coverage 0/1000)
+  /Users/siddharthgupta/Downloads/Documents/santa/data/public/ishankarnick/submission.csv: valid=1000 invalid=0 unknown_id=0 dups=0 score=125,190
+C. merged score: 125,190
+D. public-inherited improvements: 984 puzzles, −66808 ops
+Applied to store: {'improved': 984, 'kept': 16, 'rejected': 0}; store now 125,190
+VALID SUBMISSION | Total score: 125,190 across 1000 puzzles
+Exported artifacts/submission_after_public.csv score=125,190
+Report: /Users/siddharthgupta/Downloads/Documents/santa/reports/public_merge_after_apply.json

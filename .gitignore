@@ -5,3 +5,7 @@ native/optimizer
 native/*.o
 submission.csv
 data/sample_submission.csv
+third_party/goodpjw2008/triwalk
+data/public/**/*.zip
+artifacts/triwalk_state.json
+artifacts/triwalk_state_all.json

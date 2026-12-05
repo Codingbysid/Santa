@@ -1,0 +1,6 @@
+Store before Triwalk: 125,190
+Running Triwalk on 20 puzzles; time=20.0s jobs=4
+Triwalk stats: {'improved': 0, 'same': 20, 'fail': 0, 'ops_saved': 0}
+Store after: 125,190 (Δ +0)
+VALID SUBMISSION | Total score: 125,190 across 1000 puzzles
+Exported artifacts/submission_after_triwalk.csv score=125,190

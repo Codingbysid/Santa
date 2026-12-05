@@ -1,0 +1,490 @@
+{
+  "recorded_utc": "2026-12-05T08:56:41.708286+00:00",
+  "note": "Downloaded via kaggle CLI (auth available despite missing kaggle.json; CLI succeeded). License Apache-2.0 per dataset page.",
+  "sources": [
+    {
+      "name": "goodpjw2008",
+      "slug": "goodpjw2008/santa-2026-dag-lns-programs",
+      "url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+      "files": [
+        {
+          "path": "data/public/goodpjw2008/schedule17.sh",
+          "sha256": "d20fc72546b096d75c96b457ad2c29170c6bc9f9c2470d5d9e9495e292199244",
+          "bytes": 1848
+        },
+        {
+          "path": "data/public/goodpjw2008/recombine.py",
+          "sha256": "3bdc7fd9e8966a51d865c1db5a9f72b494c72d5c5c833bdda70cafb977ff2cef",
+          "bytes": 10704
+        },
+        {
+          "path": "data/public/goodpjw2008/publish_cycle.py",
+          "sha256": "26975a830cb78c198f4c6c8b3b14c304c3fbec57ebcfadd1c6435f8dacfe9008",
+          "bytes": 21874
+        },
+        {
+          "path": "data/public/goodpjw2008/collect.py",
+          "sha256": "874f3942e52bf5b8dc4ab8545e977d492c129063fac9e222bd3de1a82ef8b803",
+          "bytes": 1192
+        },
+        {
+          "path": "data/public/goodpjw2008/regcheck.csv",
+          "sha256": "2a47d12965a0380a50ab84e1f4cf534d533b8cac610e1b565730c71cb0f24cac",
+          "bytes": 129
+        },
+        {
+          "path": "data/public/goodpjw2008/viz2.py",
+          "sha256": "78768ec52cfc4f636ff0a1d34eb056bac656fe12b4933a7a72a0c6ebcae8703c",
+          "bytes": 6864
+        },
+        {
+          "path": "data/public/goodpjw2008/explainer.json",
+          "sha256": "041c24196e5ea92dbaf71a50dcfee17b4de77574f9c4bf900ca27e1d2ef7eacd",
+          "bytes": 770
+        },
+        {
+          "path": "data/public/goodpjw2008/src_extract.py",
+          "sha256": "1110bef4f9e7ed0010ff3d92fe843a4033e12a5588a0cb2f57c2fc91b65667f0",
+          "bytes": 3987
+        },
+        {
+          "path": "data/public/goodpjw2008/loop.sh",
+          "sha256": "6a4d62b4dcdb111cc615d3372cff4a0d596ef3b8379f5a84a2ba9813334691c7",
+          "bytes": 552
+        },
+        {
+          "path": "data/public/goodpjw2008/viz3.py",
+          "sha256": "bb13a8f984a4c8fe031cd00db1dfda01886b3739c5514faf7ddbe18bd00724d1",
+          "bytes": 6920
+        },
+        {
+          "path": "data/public/goodpjw2008/public_history.csv",
+          "sha256": "2f42b35a8aaba333b0f68afc10feb5c3195a9d9a29e1dd6232560dc95a941706",
+          "bytes": 2081
+        },
+        {
+          "path": "data/public/goodpjw2008/public_frontier.csv",
+          "sha256": "a668eeed04c8e0f91291fedb7f774398a7f7ead072451c03db792077606ddc98",
+          "bytes": 2004128
+        },
+        {
+          "path": "data/public/goodpjw2008/our_notebooks_lb.csv",
+          "sha256": "c85984df47e332fc43f606986939248899acf874d45e534297264b05f2a3ccdb",
+          "bytes": 14916
+        },
+        {
+          "path": "data/public/goodpjw2008/elfopt.cpp",
+          "sha256": "16f12d4963acfe795f89f9632e941fb1aea9d8d8de55ac958a45b17a02881db2",
+          "bytes": 46839
+        },
+        {
+          "path": "data/public/goodpjw2008/history.csv",
+          "sha256": "0ce404f5325df5ed64f2e422296ff2b525995cf31211a99bc2f3825b1c7837d6",
+          "bytes": 27317
+        },
+        {
+          "path": "data/public/goodpjw2008/public_history_ts.csv",
+          "sha256": "bd7616f38eecdc3ce24d9638472a44a08a5013bce0a98c75e2a2937e676f7d2c",
+          "bytes": 207255
+        },
+        {
+          "path": "data/public/goodpjw2008/ladder_full.json",
+          "sha256": "e51792d684fc43451494d4595882ffc9ef1604b3112c8e9cda6e921d1dce933a",
+          "bytes": 8240
+        },
+        {
+          "path": "data/public/goodpjw2008/schedule18.sh",
+          "sha256": "fa402d23a6d64829661547804fbca5ddcebbe1fc5211183ffa15cba602d0a3a2",
+          "bytes": 2151
+        },
+        {
+          "path": "data/public/goodpjw2008/rw_driver.py",
+          "sha256": "bd7839717042f01766622e87c0279f895aa622d106ef40b494150a91b295f41e",
+          "bytes": 4659
+        },
+        {
+          "path": "data/public/goodpjw2008/gpu_lns.py",
+          "sha256": "bf58f138e6f776887d2dd674162b441c301079bc06e8206e8439bbd162b2bf7f",
+          "bytes": 2909
+        },
+        {
+          "path": "data/public/goodpjw2008/schedule8.sh",
+          "sha256": "d363fcb5f8b9329a89af7b5f0a42a87d119f4e76423563a4b975cb9a51bfa1c8",
+          "bytes": 1951
+        },
+        {
+          "path": "data/public/goodpjw2008/tri_driver.py",
+          "sha256": "a85af3abdf1824b4109c6f76be7cc469c98eabca690031cd68da651f8c06e67e",
+          "bytes": 6594
+        },
+        {
+          "path": "data/public/goodpjw2008/pfmt.py",
+          "sha256": "854c32508cb9ce989f5324c28f559ac189ce93728752a2772ff8aa5fc8026079",
+          "bytes": 1444
+        },
+        {
+          "path": "data/public/goodpjw2008/wj_schedule2.sh",
+          "sha256": "45b942fdaa060074859452d94640f30c312c36d4ca4a09ae03530ee74d752e82",
+          "bytes": 734
+        },
+        {
+          "path": "data/public/goodpjw2008/search_stats.csv",
+          "sha256": "9cc8aad07d595231180d1ca57ebcb642105345ad17974868e3c73aa6b66b49c9",
+          "bytes": 539
+        },
+        {
+          "path": "data/public/goodpjw2008/ladder.json",
+          "sha256": "ff567f87dd9e0c2b961bc7103a5de0605d5dd1da10184d2ca529af95b836dfe0",
+          "bytes": 2166
+        },
+        {
+          "path": "data/public/goodpjw2008/lineages.py",
+          "sha256": "8bcd505a3f742dd370a5351233eb9931f7da50928ccd66a9c188dc8e38d95ec4",
+          "bytes": 2845
+        },
+        {
+          "path": "data/public/goodpjw2008/wj_driver.py",
+          "sha256": "60f55b8f2edf84e70e5968e5c1c01d2e2f5af44d3f3f9c8a5dead28e84b6ff8a",
+          "bytes": 5500
+        },
+        {
+          "path": "data/public/goodpjw2008/families.csv",
+          "sha256": "6a973fdd684762683d1bb58b362584e98dea1f34c9fa53bf845aafc71c92d5a0",
+          "bytes": 21135
+        },
+        {
+          "path": "data/public/goodpjw2008/elf.py",
+          "sha256": "d78d039ddaa946c23d06cc2a8e886c90d1a852ca7edd7fde873a8b5d9081169a",
+          "bytes": 3180
+        },
+        {
+          "path": "data/public/goodpjw2008/our_programs.csv",
+          "sha256": "a668eeed04c8e0f91291fedb7f774398a7f7ead072451c03db792077606ddc98",
+          "bytes": 2004128
+        },
+        {
+          "path": "data/public/goodpjw2008/triwalk.cpp",
+          "sha256": "e9d8ac4e95dfa35dfb87d61662ca927e81a0da5713dd78880eeb7f9b50781dc6",
+          "bytes": 42391
+        },
+        {
+          "path": "data/public/goodpjw2008/race.csv",
+          "sha256": "61e96668bdfd8f094b40e3a21aae83b1a747e47d4bbbc28f29d07d9aa7730816",
+          "bytes": 346608
+        },
+        {
+          "path": "data/public/goodpjw2008/schedule11.sh",
+          "sha256": "8cf2f91a87f941535f8b4c39b1c9848dd59ebc7204bbcd16fd4e209126e75595",
+          "bytes": 2285
+        },
+        {
+          "path": "data/public/goodpjw2008/anneal_by_size.csv",
+          "sha256": "8081586f1f362bb75eb9e2d12aa1c3642044c91c42bb11b5af84911690c3c2c0",
+          "bytes": 93
+        },
+        {
+          "path": "data/public/goodpjw2008/frontier_22nov.csv",
+          "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412",
+          "bytes": 2133279
+        },
+        {
+          "path": "data/public/goodpjw2008/schedule21.sh",
+          "sha256": "c54d1395d58678a596df802a585ac7209bc1a284ee3d4c763240b149002c8b36",
+          "bytes": 2366
+        },
+        {
+          "path": "data/public/goodpjw2008/schedule15.sh",
+          "sha256": "db61aa5f10f630ad4e710d45349106d795eb84de23e07fa27c6fcd473dcf3802",
+          "bytes": 1706
+        },
+        {
+          "path": "data/public/goodpjw2008/driver.py",
+          "sha256": "259c5426ad40ff31271e4cc6665046d4639c6fff1c61d091188441b3f71b799f",
+          "bytes": 2932
+        },
+        {
+          "path": "data/public/goodpjw2008/viz4.py",
+          "sha256": "4bac5f1832daad241f643c94866390a71fd01020d767f41490f6c2e62db25884",
+          "bytes": 6702
+        },
+        {
+          "path": "data/public/goodpjw2008/viz.py",
+          "sha256": "756218499fb44f2b73be4a8a0085c3054f2e4a3e0c23981686abef3138409ebc",
+          "bytes": 13114
+        },
+        {
+          "path": "data/public/goodpjw2008/schedule20.sh",
+          "sha256": "261c0e4393bf9a6da2ef84a45e0dfe9ff33fbc6b7664b2964605bc92d3fc982b",
+          "bytes": 2114
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_driver.py",
+          "sha256": "758a87cf4f50ca3a0e139ffe4f3c84b587cf032f856e999a77d98851e88b41dc",
+          "bytes": 4299
+        },
+        {
+          "path": "data/public/goodpjw2008/frontier_20nov.csv",
+          "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40",
+          "bytes": 2185979
+        },
+        {
+          "path": "data/public/goodpjw2008/viz5.py",
+          "sha256": "69073b6f6622f483ef31ad79909b7abf28cf3a8a75a28b0b368d2f722329d8a8",
+          "bytes": 8135
+        },
+        {
+          "path": "data/public/goodpjw2008/recomb_pass.py",
+          "sha256": "c69e94241abc72784cf48dddcfa6354685332ed15ab66a3d3638ba84f2d8d606",
+          "bytes": 4562
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/incremental_seeded.cpp",
+          "sha256": "38374d2cc8c7e8b421d7c028cf7cac1921f061c632516197586f580b6faae87b",
+          "bytes": 5862
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/compact.inc",
+          "sha256": "4132404aca1128d1e6c47eac6977a7a1577932a4438697eebc9e162ada5f3238",
+          "bytes": 9999
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/anneal.cpp",
+          "sha256": "0e4ec5db401e7b0642c93d3499634e8790dd78efa02f6ab689cf8be23e6befbb",
+          "bytes": 5743
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/compact_rotate.cpp",
+          "sha256": "d2507768fa70f83f9f3bdb69218ef8e4bcec91ca100e1319956c91b94012c4cb",
+          "bytes": 5585
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/baseline_mask.cpp",
+          "sha256": "a3f5385fd0cec1a1902e70f47d2de0ac0115869a2f171a761b4353f651ec2e59",
+          "bytes": 309
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/states.inc",
+          "sha256": "a317af6a77ca1b2de3ec1c9a61e6604b3f9427e2b331d0b1e34fca5859b8d67e",
+          "bytes": 8173
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/main.inc",
+          "sha256": "7e514496bf56d073908cf137ebc9a6290826a422486316ef8f66577915625b52",
+          "bytes": 1192
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/anneal_seeded.cpp",
+          "sha256": "56917592935312165c805906abb7bbf5259c5df9c095e9305e4c7573226d84c9",
+          "bytes": 6112
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/quartet.cpp",
+          "sha256": "99b210b8531090df731b42748e5dcd311e1cc01094cd6f38fe075e981fb379a5",
+          "bytes": 7826
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/neutral.inc",
+          "sha256": "37f0eb32fa83f0b7d3d0a5262fa96253e824a7467c125c3e219c66a8187d4027",
+          "bytes": 3886
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/cache_lookup.inc",
+          "sha256": "37a48bf4043e7c408f7e24c6a0a4917e9acde6cd133c881aa63339d641b3b591",
+          "bytes": 3335
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/fast_perturb.inc",
+          "sha256": "5a2154f2e18db8888dd1de10684fb409015b01627b5f7817fbe4856a1a050cb2",
+          "bytes": 4061
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/recipe_lookup.inc",
+          "sha256": "6eab4d783e02989a2b6027bdfeeea0c1f55a2000d0b75fe3eee376fe20a323a3",
+          "bytes": 1756
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/common.inc",
+          "sha256": "2b876924774e19a9ba1ba1ed52351eb5485895be6759e3720b0d5091a50a61d6",
+          "bytes": 7172
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/cache_perturb.inc",
+          "sha256": "8cb736e327b7cbfc6c94607a30aac11f17b54ff653c77d33d0ba207def02c392",
+          "bytes": 3669
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/cross.inc",
+          "sha256": "7a742c6c5faca1727c57ec092b80d6eb7bb616d2c1ab2bc747cfc0789ea246bb",
+          "bytes": 4268
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/compact_mask.cpp",
+          "sha256": "bb6c7a0711b4db50d3995706677d08fa80d70cbfee7b9a0504b47f963308c2a1",
+          "bytes": 296
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/incremental.cpp",
+          "sha256": "7a0d5327d0883e04c80c42761d7ec53e6cc3fbc45b36e0700bf5b1900dc09e8f",
+          "bytes": 5488
+        },
+        {
+          "path": "data/public/goodpjw2008/wangjakie_strategies/NOTICE.md",
+          "sha256": "84956ff605a07d25f4b9f663d143cd30d7acd4d95aa5f6e6c0405b6c7c535e4d",
+          "bytes": 654
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/test_joint_interfaces.cpp",
+          "sha256": "7c71e5ecf872dca465eea7ddb0f57e406e7fc68b10e9c3949fa4df103e20b661",
+          "bytes": 1463
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/santa_factor64.h",
+          "sha256": "75467477a9633b33249b895967690d6a5032d6c14e0b14fc16c34731c26c3918",
+          "bytes": 4009
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_outside_alias.cpp",
+          "sha256": "89f06b524c46f51f16dcc91817c5a01cdbb8534830438d343b9779d61a1bcf70",
+          "bytes": 7437
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/test_interface_relay.cpp",
+          "sha256": "ead7bd1f21b7cfdecd67d97a45dcc971053dc2ab3ffaed93f775d8332f0b58ee",
+          "bytes": 1165
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_product_distance.cpp",
+          "sha256": "cef7b8dfa660899be895b508b0ef593de0d4b1e9cca27c8940020dee5fb4cd9e",
+          "bytes": 9855
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_numeric_splice.h",
+          "sha256": "7a0f9e3aa439fca272829439dd71dfb03492008e012397e088064967996cb231",
+          "bytes": 2046
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/test_interface_closure.cpp",
+          "sha256": "79d015755be80ea2acdf78cbf8966aa50954a87141cb42ad0820df73f7d5a733",
+          "bytes": 3842
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_tail_rollout.cpp",
+          "sha256": "030435cfd58aae9a185fcbd87710cfe1ddc1b5d58f03af4e763f168d72359f71",
+          "bytes": 14232
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_whole_graph.cpp",
+          "sha256": "f229a12f4274af7774dcfaf5309a4d18fcc93b1b53f9a923f4a76e5f3631d352",
+          "bytes": 20469
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_interface_relay.cpp",
+          "sha256": "2d8b8628b016bacca9e1a6247c72432d4d608c71a595cad60bb12bc430f039ef",
+          "bytes": 10795
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_congruence_generated.cpp",
+          "sha256": "302d82ab7702b72dec16def7e79f59e308552b5760d31b35492f4f287d075894",
+          "bytes": 21109
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_multiplier_lanes.cpp",
+          "sha256": "575f8a0ab80bf7da45edd37bfefb11ea74288db7fefabd48feaa51db91359340",
+          "bytes": 30875
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_target_blocks.cpp",
+          "sha256": "aa3cb9e21a1a58267209fb9bf5b07bb36a310864ad7dcfb599f7b416a114f62a",
+          "bytes": 34403
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_global_schedule.cpp",
+          "sha256": "36d6e43daeb84e849a38195f12310dfdb0704c7983495761c2e94674e8ff39a2",
+          "bytes": 5353
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_cumulative_sets.cpp",
+          "sha256": "0b6a7d1be0227df02900141f30cf5eb3762d34fc50e1af8e62e6c5b824582af6",
+          "bytes": 14615
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_window.cpp",
+          "sha256": "393c46382e85c9fe78267abdb35dd2403f6c1014ffb694802df8e54e005f67a3",
+          "bytes": 41780
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/test_numeric_splice.cpp",
+          "sha256": "a55b23baa9c02d9a174cad86afced8a08a2b02b62815cb233b535ad77209ef9d",
+          "bytes": 1127
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/test_outside_alias.cpp",
+          "sha256": "12ff0f861e0a153a9b94163c01e9bef0b5c2f9dcd752db77b79363286415c81d",
+          "bytes": 979
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_reverse_bridges.cpp",
+          "sha256": "e7adeecdcedb08b2376466a0ca412401a66ed292f1e79b6ea932c840d04c9a62",
+          "bytes": 8146
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_multiplier_frontier.cpp",
+          "sha256": "d906ad96f799ec9367fecddccb516bccd72aee66e0fdb7bcdb15d4c5aa72c1e6",
+          "bytes": 40496
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_block_rebuild.cpp",
+          "sha256": "881a510c8ffe1a640ecf39819fe85944f7e1a5239603bb86e4664509f511b360",
+          "bytes": 28739
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_shared_synthesis.cpp",
+          "sha256": "5cf1fb7ff2dbd4a83ac20c721361f9b939e6dd517594297fdf2fd0376d8461ac",
+          "bytes": 26731
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/NOTICE.md",
+          "sha256": "2ebeb703fa7b10ae885b1c231939bed1fc1cb6dbd35f4be3737ae0f7ae1419e1",
+          "bytes": 754
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_interface_closure.cpp",
+          "sha256": "da5639ab94e3a25973c96ce77e9d6d8f712775de83bb0eb4c11f5a7cbb1bfc4b",
+          "bytes": 19795
+        },
+        {
+          "path": "data/public/goodpjw2008/atakan_optimizers/elf_joint_interfaces.cpp",
+          "sha256": "d63b49803cdce6dc89209c98491a4a3db67123b4d4a970398e7d27ef6a7c34ce",
+          "bytes": 8368
+        }
+      ]
+    },
+    {
+      "name": "ishankarnick",
+      "slug": "ishankarnick/santa-2026-frontier-programs",
+      "url": "https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs",
+      "files": [
+        {
+          "path": "data/public/ishankarnick/CREDITS.md",
+          "sha256": "55171a15230635a4a5a5b45b8671b2090cfca7889dee7419c6260c26f935c4c0",
+          "bytes": 2580
+        },
+        {
+          "path": "data/public/ishankarnick/submission.csv",
+          "sha256": "66acd75c8a455edda1da4acbbf1dc375b09e55a89edde7cc6955aee4977459c1",
+          "bytes": 2004153
+        },
+        {
+          "path": "data/public/ishankarnick/README.md",
+          "sha256": "4787bb14da1ad26bb47bd1e2987e8f54ad215b22e52c89820e6d338fe12001b5",
+          "bytes": 1365
+        },
+        {
+          "path": "data/public/ishankarnick/sources.csv",
+          "sha256": "b3e0173c3875f35bc06764cc8870ceacc42ad8e2621a2f6aac2e536cb1ec8ff6",
+          "bytes": 48765
+        }
+      ]
+    }
+  ]
+}
