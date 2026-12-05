@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+native/optimizer
+native/*.o
+submission.csv
+data/sample_submission.csv
