@@ -1,0 +1,575 @@
+{
+  "puzzles": 51,
+  "graph_hashes": [
+    {
+      "id": "scored_0485",
+      "incumbent_graph": "2e3dd7047c1550181adf29ac",
+      "incumbent_program": "2d287ec58a47ac62",
+      "alt_graph": "51c0368c211fcd7e7d1bd019",
+      "alt_program": "43e68c950796dfae",
+      "same_values": true,
+      "incumbent_len": 2,
+      "alt_len": 2
+    },
+    {
+      "id": "scored_0392",
+      "incumbent_graph": "a80717f0d634d8f0b342e4e7",
+      "incumbent_program": "3c0a12c9b7f0c831",
+      "alt_graph": "fe0fe69d3377b042441cade6",
+      "alt_program": "e6076a1c553e6742",
+      "same_values": false,
+      "incumbent_len": 93,
+      "alt_len": 93
+    },
+    {
+      "id": "scored_0132",
+      "incumbent_graph": "1d1f2ec37817544dc8405a94",
+      "incumbent_program": "f5b9be048dd0483c",
+      "alt_graph": "32dd3848acbe8a1abd911113",
+      "alt_program": "a6ab39da1feb2fa8",
+      "same_values": false,
+      "incumbent_len": 91,
+      "alt_len": 91
+    },
+    {
+      "id": "scored_0749",
+      "incumbent_graph": "a21a5afd1c3216342504253d",
+      "incumbent_program": "113ee0abe6bc970f",
+      "alt_graph": "5670c59b17ac2d5c8a271a73",
+      "alt_program": "d8dbe0ebe1d166cb",
+      "same_values": false,
+      "incumbent_len": 81,
+      "alt_len": 81
+    },
+    {
+      "id": "scored_0449",
+      "incumbent_graph": "0e163a4e5698ac7904872afb",
+      "incumbent_program": "c87082032d7d8779",
+      "alt_graph": "4e7b5452eb3b53b359b643f6",
+      "alt_program": "4a395c9d22e75a5a",
+      "same_values": false,
+      "incumbent_len": 84,
+      "alt_len": 84
+    },
+    {
+      "id": "scored_0830",
+      "incumbent_graph": "d27338645b97a58a06c7025b",
+      "incumbent_program": "feb9cfd96bd4e2fd",
+      "alt_graph": "2399f6d8e91897416335ab2f",
+      "alt_program": "9f0a71195cd770cd",
+      "same_values": false,
+      "incumbent_len": 91,
+      "alt_len": 91
+    },
+    {
+      "id": "scored_0402",
+      "incumbent_graph": "3454ab2144fe7de3450fa5ab",
+      "incumbent_program": "54c9a09290184fcb",
+      "alt_graph": "89aa0802d139ca5350e37354",
+      "alt_program": "e5109ea54c0ee736",
+      "same_values": false,
+      "incumbent_len": 82,
+      "alt_len": 82
+    },
+    {
+      "id": "scored_0061",
+      "incumbent_graph": "dea4ce2b0e4cfa057e8a6fa0",
+      "incumbent_program": "b281988c89d06d85",
+      "alt_graph": "d81eabc20260a6c07f7ca236",
+      "alt_program": "d352e071d25d547f",
+      "same_values": true,
+      "incumbent_len": 4,
+      "alt_len": 4
+    },
+    {
+      "id": "scored_0126",
+      "incumbent_graph": "15e7d468287566e0549f8850",
+      "incumbent_program": "1b4a5f434af64468",
+      "alt_graph": "1155cb2cc673d033a2c330b8",
+      "alt_program": "dc01b49338626ff1",
+      "same_values": true,
+      "incumbent_len": 4,
+      "alt_len": 4
+    },
+    {
+      "id": "scored_0339",
+      "incumbent_graph": "b753ed633941d4ea83a37230",
+      "incumbent_program": "6c76e2771b94f875",
+      "alt_graph": "ca360532b0d8820d92b23a18",
+      "alt_program": "051c1a3562af14cf",
+      "same_values": false,
+      "incumbent_len": 82,
+      "alt_len": 82
+    },
+    {
+      "id": "scored_0723",
+      "incumbent_graph": "72a5b2c3100dfce3198b7813",
+      "incumbent_program": "6432bb10be53895f",
+      "alt_graph": "61db5ea4a44288a43499a4d4",
+      "alt_program": "eb0db687df59a3d7",
+      "same_values": false,
+      "incumbent_len": 86,
+      "alt_len": 86
+    },
+    {
+      "id": "scored_0755",
+      "incumbent_graph": "949da829a0e30fa1a60d5d49",
+      "incumbent_program": "ee59057dc345de7d",
+      "alt_graph": "9caec8ed5822c8d464323779",
+      "alt_program": "f2e8d5fb57c8b261",
+      "same_values": true,
+      "incumbent_len": 91,
+      "alt_len": 91
+    },
+    {
+      "id": "scored_0490",
+      "incumbent_graph": "5bf1d9cb99bac845355e3160",
+      "incumbent_program": "c567bd4d49db5ac9",
+      "alt_graph": "e94a8ff3e49c2b627df7ebd9",
+      "alt_program": "a32f0af6e83044df",
+      "same_values": true,
+      "incumbent_len": 4,
+      "alt_len": 4
+    },
+    {
+      "id": "scored_0307",
+      "incumbent_graph": "18d8748b26efea61366b7eeb",
+      "incumbent_program": "24f915dd66587453",
+      "alt_graph": "ce87a97c4e42cfce7788297e",
+      "alt_program": "2964192f69bf795d",
+      "same_values": false,
+      "incumbent_len": 94,
+      "alt_len": 94
+    },
+    {
+      "id": "scored_0343",
+      "incumbent_graph": "5e803adce6c4f8a6d2bb26ce",
+      "incumbent_program": "3f4d526ee900e71d",
+      "alt_graph": "ff3cbdff9a46e8c721b06a59",
+      "alt_program": "f12b51e2e69fb4aa",
+      "same_values": true,
+      "incumbent_len": 99,
+      "alt_len": 99
+    },
+    {
+      "id": "scored_0534",
+      "incumbent_graph": "638435df1ed55a3413a1ca6a",
+      "incumbent_program": "0baa8ed7cb2e3417",
+      "alt_graph": "9c5b4fb55fa975696bbe39ab",
+      "alt_program": "cc75536ee50f2f9a",
+      "same_values": true,
+      "incumbent_len": 104,
+      "alt_len": 104
+    },
+    {
+      "id": "scored_0347",
+      "incumbent_graph": "32b938102f1cad1ac2189c9c",
+      "incumbent_program": "871cfe659f746a05",
+      "alt_graph": "5e86080f2f6317ec4d95cc51",
+      "alt_program": "21a81e6bbe3593ae",
+      "same_values": false,
+      "incumbent_len": 94,
+      "alt_len": 94
+    },
+    {
+      "id": "scored_0758",
+      "incumbent_graph": "16f31bdb5a724adb00ed5464",
+      "incumbent_program": "f1863f14bb61d79c",
+      "alt_graph": "3e667345a45c707649ff8f81",
+      "alt_program": "c0901c2d6a3bd62e",
+      "same_values": false,
+      "incumbent_len": 97,
+      "alt_len": 97
+    },
+    {
+      "id": "scored_0967",
+      "incumbent_graph": "636c48070ad8f89a0267452a",
+      "incumbent_program": "e180195cdcb41ba2",
+      "alt_graph": "27a0f3fbb94b4cb414c20967",
+      "alt_program": "8b383d904a296a1a",
+      "same_values": false,
+      "incumbent_len": 95,
+      "alt_len": 95
+    },
+    {
+      "id": "scored_0156",
+      "incumbent_graph": "445a396c9c464ba99c2d803d",
+      "incumbent_program": "71d0327cf30a765d",
+      "alt_graph": "9295261273430666523d8941",
+      "alt_program": "36c6284c5ae71116",
+      "same_values": false,
+      "incumbent_len": 109,
+      "alt_len": 109
+    },
+    {
+      "id": "scored_0978",
+      "incumbent_graph": "cde6af476176263a31dd2562",
+      "incumbent_program": "0e11830c7f394219",
+      "alt_graph": "7af307a801813eed042fce92",
+      "alt_program": "3719134876411352",
+      "same_values": false,
+      "incumbent_len": 93,
+      "alt_len": 93
+    },
+    {
+      "id": "scored_0889",
+      "incumbent_graph": "550b59e4a7f461d3597bb5c9",
+      "incumbent_program": "e0d2fa955588899c",
+      "alt_graph": "28598ecead1a5d78e333c3c8",
+      "alt_program": "65e06c4e992b73a2",
+      "same_values": false,
+      "incumbent_len": 97,
+      "alt_len": 97
+    },
+    {
+      "id": "scored_0524",
+      "incumbent_graph": "bffb8f630709057cd72b606b",
+      "incumbent_program": "dd4c218371d0d18f",
+      "alt_graph": "cde5f6934c7c4e8dd8391a98",
+      "alt_program": "237ca27781438570",
+      "same_values": true,
+      "incumbent_len": 106,
+      "alt_len": 106
+    },
+    {
+      "id": "scored_0542",
+      "incumbent_graph": "6c2282df93ce377688052065",
+      "incumbent_program": "6d44a7e298a9e5d9",
+      "alt_graph": "8e02a1514516852853f2d58b",
+      "alt_program": "95fccd483fa416ff",
+      "same_values": false,
+      "incumbent_len": 96,
+      "alt_len": 96
+    },
+    {
+      "id": "scored_0394",
+      "incumbent_graph": "580cd276e4c6e8c157f95558",
+      "incumbent_program": "e63ab3aca3912fda",
+      "alt_graph": "e8d8c0ead8ceec0051d9030f",
+      "alt_program": "ea35908d21c5ca59",
+      "same_values": false,
+      "incumbent_len": 113,
+      "alt_len": 113
+    },
+    {
+      "id": "scored_0267",
+      "incumbent_graph": "db35e4f1aa15edc5e65e6cc3",
+      "incumbent_program": "413c49fde0ba8b71",
+      "alt_graph": "ed5937685785389d7f26618c",
+      "alt_program": "e7655dfe090817f8",
+      "same_values": false,
+      "incumbent_len": 103,
+      "alt_len": 103
+    },
+    {
+      "id": "scored_0862",
+      "incumbent_graph": "c5f4a25f013f7ed253faea34",
+      "incumbent_program": "341153ac435daea3",
+      "alt_graph": "d87f47217864302e60cb1fb8",
+      "alt_program": "997494cb8706df70",
+      "same_values": true,
+      "incumbent_len": 104,
+      "alt_len": 104
+    },
+    {
+      "id": "scored_0038",
+      "incumbent_graph": "db9e55c88f631d469ea1965a",
+      "incumbent_program": "5f90bed72d03c0aa",
+      "alt_graph": "b5930aa312c3c9196625e13e",
+      "alt_program": "b64f111ab752d51d",
+      "same_values": false,
+      "incumbent_len": 136,
+      "alt_len": 136
+    },
+    {
+      "id": "scored_0502",
+      "incumbent_graph": "8030bead22a03d76b11a43c5",
+      "incumbent_program": "011ec5b9216d6740",
+      "alt_graph": "25464f2e87f149b385c7f23b",
+      "alt_program": "35abca958a662cd4",
+      "same_values": false,
+      "incumbent_len": 154,
+      "alt_len": 154
+    },
+    {
+      "id": "scored_0332",
+      "incumbent_graph": "60f5646207b5f3bb57ec5dd5",
+      "incumbent_program": "00cdfea29fb6ec41",
+      "alt_graph": "4fa3874df88b11f692b1ee06",
+      "alt_program": "6fbeea0a8639da34",
+      "same_values": false,
+      "incumbent_len": 132,
+      "alt_len": 132
+    },
+    {
+      "id": "scored_0302",
+      "incumbent_graph": "3e676fd04474adb7614fe73f",
+      "incumbent_program": "a30ac390f9f99ee8",
+      "alt_graph": "1900b2f9d620dbc0f590c345",
+      "alt_program": "12a71b0fde368f79",
+      "same_values": true,
+      "incumbent_len": 115,
+      "alt_len": 115
+    },
+    {
+      "id": "scored_0013",
+      "incumbent_graph": "6b091ce8dd68d5c1e74245f6",
+      "incumbent_program": "a274a8c15ba33c95",
+      "alt_graph": "bde34f046af946dcff5bae92",
+      "alt_program": "d9906262a83ab691",
+      "same_values": false,
+      "incumbent_len": 165,
+      "alt_len": 165
+    },
+    {
+      "id": "scored_0158",
+      "incumbent_graph": "8b0fe90c65564d5c15b6e90f",
+      "incumbent_program": "b9220f2018f2fc69",
+      "alt_graph": "513b189961a94e1533503b23",
+      "alt_program": "f84000c2d4ea0fc5",
+      "same_values": false,
+      "incumbent_len": 138,
+      "alt_len": 138
+    },
+    {
+      "id": "scored_0662",
+      "incumbent_graph": "0add403c3d1d955e50e6e4fd",
+      "incumbent_program": "2b303bb46318624a",
+      "alt_graph": "94969ac92e0f90f0e19bea7c",
+      "alt_program": "c1955987b858fb09",
+      "same_values": false,
+      "incumbent_len": 154,
+      "alt_len": 154
+    },
+    {
+      "id": "scored_0693",
+      "incumbent_graph": "a394b2677ce6050f21a9ed1f",
+      "incumbent_program": "3c0cd5c29b411d08",
+      "alt_graph": "d733715e7ecd091e835d7117",
+      "alt_program": "5bc414830034a0e8",
+      "same_values": true,
+      "incumbent_len": 117,
+      "alt_len": 117
+    },
+    {
+      "id": "scored_0080",
+      "incumbent_graph": "060e5526db807899d94477ee",
+      "incumbent_program": "4d7c2bb59b28558e",
+      "alt_graph": "4149244c974427be77a092ac",
+      "alt_program": "d507daea765eff01",
+      "same_values": false,
+      "incumbent_len": 139,
+      "alt_len": 139
+    },
+    {
+      "id": "scored_0544",
+      "incumbent_graph": "3c3570818ed8176df44bd39b",
+      "incumbent_program": "0e92859448d05716",
+      "alt_graph": "adcefec8d662873f00a49aeb",
+      "alt_program": "4d91879c4d153b30",
+      "same_values": false,
+      "incumbent_len": 162,
+      "alt_len": 162
+    },
+    {
+      "id": "scored_0516",
+      "incumbent_graph": "6a42b08ac0878aa73132801b",
+      "incumbent_program": "c718e930b8a3f966",
+      "alt_graph": "4bc4b05b70143413844d323e",
+      "alt_program": "c519337ca1c1eabd",
+      "same_values": true,
+      "incumbent_len": 141,
+      "alt_len": 141
+    },
+    {
+      "id": "scored_0214",
+      "incumbent_graph": "5818533df9ccd8170945c684",
+      "incumbent_program": "717b655a9a857dc9",
+      "alt_graph": "d163d5adaa5d1870e2738a2e",
+      "alt_program": "210e2e9d06607364",
+      "same_values": false,
+      "incumbent_len": 123,
+      "alt_len": 123
+    },
+    {
+      "id": "scored_0435",
+      "incumbent_graph": "00168fe301dc32db4027b48d",
+      "incumbent_program": "a923878bb1629c1c",
+      "alt_graph": "32957b06960128da1917d72b",
+      "alt_program": "55b685251c906951",
+      "same_values": false,
+      "incumbent_len": 115,
+      "alt_len": 115
+    },
+    {
+      "id": "scored_0408",
+      "incumbent_graph": "d0030ba7492e7e41f6fecc05",
+      "incumbent_program": "f37eb4031db3eb36",
+      "alt_graph": "4d23e3d11f36a1b81c697c71",
+      "alt_program": "bdaa04f0063c8c09",
+      "same_values": false,
+      "incumbent_len": 147,
+      "alt_len": 147
+    },
+    {
+      "id": "scored_0694",
+      "incumbent_graph": "0a27e7b90ed31df1f9b2e3ed",
+      "incumbent_program": "a45c75d86339cb4e",
+      "alt_graph": "47851ba9aa6056b7df5a9227",
+      "alt_program": "42f542ccbd843f7d",
+      "same_values": true,
+      "incumbent_len": 145,
+      "alt_len": 145
+    },
+    {
+      "id": "scored_0491",
+      "incumbent_graph": "55c0cae006bb83cf795d5cf2",
+      "incumbent_program": "b85282967a2648d1",
+      "alt_graph": "374f7bb46a2ae977be03737c",
+      "alt_program": "1e07e0760c3c6a44",
+      "same_values": false,
+      "incumbent_len": 171,
+      "alt_len": 171
+    },
+    {
+      "id": "scored_0573",
+      "incumbent_graph": "5b6c7e4128987167b7fc9050",
+      "incumbent_program": "ed19a57e00219ab9",
+      "alt_graph": "39fde12485d71e405e4b204f",
+      "alt_program": "a372d68d87f5d9db",
+      "same_values": false,
+      "incumbent_len": 171,
+      "alt_len": 171
+    },
+    {
+      "id": "scored_0020",
+      "incumbent_graph": "5b62958bf1cba5f72df0842a",
+      "incumbent_program": "f6add6f5799b2ac6",
+      "alt_graph": "7b74fd23c5f86523e1b88750",
+      "alt_program": "ee6631b79a54d8c9",
+      "same_values": false,
+      "incumbent_len": 230,
+      "alt_len": 230
+    },
+    {
+      "id": "scored_0632",
+      "incumbent_graph": "7c02dda476e5c0f55b431574",
+      "incumbent_program": "447b1d74369c1784",
+      "alt_graph": "ae54dbb905e4e5cf967a6dda",
+      "alt_program": "f0ef891f4afb6370",
+      "same_values": false,
+      "incumbent_len": 171,
+      "alt_len": 171
+    },
+    {
+      "id": "scored_0664",
+      "incumbent_graph": "578258b82faefbcbf9ef8543",
+      "incumbent_program": "50ed5946e7e31b0c",
+      "alt_graph": "8d03a154d102715b0510360a",
+      "alt_program": "bd29f1eeaa0fff1f",
+      "same_values": false,
+      "incumbent_len": 197,
+      "alt_len": 197
+    },
+    {
+      "id": "scored_0342",
+      "incumbent_graph": "9886a2f16e59e17a6b52a436",
+      "incumbent_program": "547b6cc939d63750",
+      "alt_graph": "9ab391b2af678ea2b9959339",
+      "alt_program": "06c52b8ccd0d50b7",
+      "same_values": false,
+      "incumbent_len": 191,
+      "alt_len": 191
+    },
+    {
+      "id": "scored_0010",
+      "incumbent_graph": "99814e0758f493efa323ed7a",
+      "incumbent_program": "16cb29321eb9bc14",
+      "alt_graph": "4c4f9f5d7aee960e3b5ed4d2",
+      "alt_program": "cf08250eea1d5496",
+      "same_values": false,
+      "incumbent_len": 170,
+      "alt_len": 170
+    },
+    {
+      "id": "scored_0224",
+      "incumbent_graph": "b0e52b44942a58b28749799f",
+      "incumbent_program": "7f4ecf4af393a8bf",
+      "alt_graph": "f71e271d8a34a1735618f1eb",
+      "alt_program": "d72cbf250eb68150",
+      "same_values": false,
+      "incumbent_len": 169,
+      "alt_len": 169
+    },
+    {
+      "id": "scored_0552",
+      "incumbent_graph": "52a65b91da809d02e996ee60",
+      "incumbent_program": "28e8349e12b55197",
+      "alt_graph": "62ff349e2ab17b83128c3e5d",
+      "alt_program": "7fb91520d5dee4db",
+      "same_values": false,
+      "incumbent_len": 208,
+      "alt_len": 208
+    }
+  ],
+  "requested_sec_per_call": 2.0,
+  "wall_sec": 53.68788212502841,
+  "arm_A_incumbent": {
+    "stats": {
+      "improved": 0,
+      "no_gain": 51,
+      "fail": 0,
+      "timeout": 0,
+      "malformed": 0,
+      "invalid": 0,
+      "skipped": 0,
+      "ops_saved": 0,
+      "archived_v": 26,
+      "archived_r": 0,
+      "successful_searches": 51,
+      "engine_errors": 0
+    },
+    "measured_cpu_sec": 93.08,
+    "sum_of_process_wall_sec": 104.7491823809105,
+    "n": 51,
+    "by_status": {
+      "no_gain": 51
+    },
+    "by_reason": {
+      "verified_equal": 51
+    },
+    "by_rc": {
+      "0": 51
+    }
+  },
+  "arm_B_alternative": {
+    "stats": {
+      "improved": 0,
+      "no_gain": 51,
+      "fail": 0,
+      "timeout": 0,
+      "malformed": 0,
+      "invalid": 0,
+      "skipped": 0,
+      "ops_saved": 0,
+      "archived_v": 32,
+      "archived_r": 0,
+      "successful_searches": 51,
+      "engine_errors": 0
+    },
+    "measured_cpu_sec": 100.59,
+    "sum_of_process_wall_sec": 102.64397679438116,
+    "n": 51,
+    "by_status": {
+      "no_gain": 51
+    },
+    "by_reason": {
+      "verified_equal": 51
+    },
+    "by_rc": {
+      "0": 51
+    }
+  },
+  "ops_saved": 0,
+  "note": "measured_cpu_sec is user+sys from /usr/bin/time -p. requested_sec_per_call is the engine budget."
+}

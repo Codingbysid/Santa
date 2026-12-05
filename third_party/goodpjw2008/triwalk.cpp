@@ -535,10 +535,20 @@ int main(int argc, char** argv) {
         // equal-length end state (for the archive / the next round)
         if (E->best == (int)p.prog.size()) { for (int k = 0; k < 2 && E->endProg.empty(); k++) { if (k) E->loadSet(E->feasSet.empty() ? E->bestSet : E->feasSet); E->pruneAll(-1);
             vector<array<int, 4>> o; if (E->cost() <= E->best && E->schedule(o, 2, 20000) && (int)o.size() <= E->best) E->endProg = o; } }
+        // feasSet can be unschedulable; retry the best (incumbent) value set before giving up
+        bool schedFallback = false;
+        if (E->best == (int)p.prog.size() && E->endProg.empty()) {
+            E->loadSet(E->bestSet.empty() ? S : E->bestSet);
+            E->pruneAll(-1);
+            vector<array<int, 4>> o;
+            if (E->cost() <= E->best && E->schedule(o, 4, 80000) && (int)o.size() <= E->best) E->endProg = o;
+            if (E->endProg.empty()) { E->endProg = p.prog; schedFallback = true; }
+        }
         double dt = now() - t0;
         if (verbose) cerr << p.id << " prog " << p.prog.size() << " set " << c0 << " tri " << tri0 << " cand " << cand0 << " crit0 " << z << " | prop/s " << (ll)(E->stProp / dt) << " U/s " << (ll)(E->stU / dt) << " swap/s " << (ll)(E->stSwap / dt)
             << " up/s " << (ll)(E->stUp / dt) << " clos/s " << (ll)(E->stClos / dt) << "(" << (ll)(E->stClos2 / dt) << ")" << " rebuilds " << E->stReb << " sched " << E->stSched << " fail " << E->stSchedFail << " rb " << E->stRb << "/" << E->stRbHit << "/" << E->stRbAcc << "/" << E->stRbGain << " rbT " << fixed << setprecision(1) << E->rbTime << " deep " << E->stDeep << "/" << E->stDeepHit << "/" << E->stDeepAcc << " deepT " << E->deepTime << " f " << E->lastF[2] << "," << E->lastF[3] << "," << E->lastF[4] << "," << E->lastF[5] << "," << E->lastF[6] << " back " << E->stBack << " schedT " << fixed << setprecision(2) << E->schedTime << " ->";
         cerr << " " << p.id << " " << p.prog.size() << " -> " << E->best << "\n";
+        if (schedFallback) cerr << p.id << " no-sched-fallback\n";
         if (E->best < (int)p.prog.size()) {
             cout << "R " << p.id << " " << p.prog.size() << " " << E->bestProg.size() << "\n";
             for (auto& x : E->bestProg) cout << (char)x[0] << " " << x[1] << " " << x[2] << " " << x[3] << "\n";

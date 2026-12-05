@@ -92,6 +92,7 @@ These are engineering fixes — **not** claimed to reach 120k alone.
 | A. Local incumbent | 191,998 | — |
 | C. After public merge | 125,190 | −66,808 (public) |
 | E. After our search | **125,190** (no further reduction) | **0** (Triwalk 8s×1000 + native heavy-48) |
+| Restart A/B + joint + recombine (see `PHASE5_6_REPORT.md`) | **125,190** | **0** (measured; gap to 123,190 = 2,000) |
 
 ## Repro commands
 

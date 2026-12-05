@@ -1,0 +1,490 @@
+{
+  "before": 125190,
+  "after": 125190,
+  "ortools": true,
+  "improved": 0,
+  "ops_saved": 0,
+  "puzzles": 40,
+  "details": [
+    {
+      "id": "scored_0485",
+      "meta": {
+        "regions": 0,
+        "cp_sat": true,
+        "tried": 0,
+        "wins": 0
+      },
+      "old": 2,
+      "new": null,
+      "secs": 0.04669458401622251
+    },
+    {
+      "id": "scored_0478",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 75,
+      "new": null,
+      "secs": 0.2271966669941321
+    },
+    {
+      "id": "scored_0392",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 93,
+      "new": null,
+      "secs": 0.3600071659893729
+    },
+    {
+      "id": "scored_0132",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 91,
+      "new": null,
+      "secs": 0.27820720797171816
+    },
+    {
+      "id": "scored_0749",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 81,
+      "new": null,
+      "secs": 0.22003324999241158
+    },
+    {
+      "id": "scored_0449",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 84,
+      "new": null,
+      "secs": 0.41965300001902506
+    },
+    {
+      "id": "scored_0830",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 91,
+      "new": null,
+      "secs": 0.27360183402197435
+    },
+    {
+      "id": "scored_0596",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 92,
+      "new": null,
+      "secs": 0.16734229098074138
+    },
+    {
+      "id": "scored_0570",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 77,
+      "new": null,
+      "secs": 0.14099037501728162
+    },
+    {
+      "id": "scored_0402",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 82,
+      "new": null,
+      "secs": 1.0222717919969
+    },
+    {
+      "id": "scored_0061",
+      "meta": {
+        "regions": 1,
+        "cp_sat": true,
+        "tried": 1,
+        "wins": 0
+      },
+      "old": 4,
+      "new": null,
+      "secs": 0.0025104170199483633
+    },
+    {
+      "id": "scored_0126",
+      "meta": {
+        "regions": 1,
+        "cp_sat": true,
+        "tried": 1,
+        "wins": 0
+      },
+      "old": 4,
+      "new": null,
+      "secs": 0.001330625033006072
+    },
+    {
+      "id": "scored_0339",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 82,
+      "new": null,
+      "secs": 0.3019277499988675
+    },
+    {
+      "id": "scored_0723",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 86,
+      "new": null,
+      "secs": 0.3564201660337858
+    },
+    {
+      "id": "scored_0755",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 91,
+      "new": null,
+      "secs": 0.17502683401107788
+    },
+    {
+      "id": "scored_0490",
+      "meta": {
+        "regions": 1,
+        "cp_sat": true,
+        "tried": 1,
+        "wins": 0
+      },
+      "old": 4,
+      "new": null,
+      "secs": 0.0015197499888017774
+    },
+    {
+      "id": "scored_0307",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 94,
+      "new": null,
+      "secs": 0.5325607919949107
+    },
+    {
+      "id": "scored_0343",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 99,
+      "new": null,
+      "secs": 0.27772533299867064
+    },
+    {
+      "id": "scored_0534",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 104,
+      "new": null,
+      "secs": 0.22990695800399408
+    },
+    {
+      "id": "scored_0347",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 94,
+      "new": null,
+      "secs": 0.4043572499649599
+    },
+    {
+      "id": "scored_0758",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 97,
+      "new": null,
+      "secs": 0.5009806670132093
+    },
+    {
+      "id": "scored_0967",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 95,
+      "new": null,
+      "secs": 0.5666799579630606
+    },
+    {
+      "id": "scored_0156",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 109,
+      "new": null,
+      "secs": 0.5430515829939395
+    },
+    {
+      "id": "scored_0501",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 107,
+      "new": null,
+      "secs": 0.24535195901989937
+    },
+    {
+      "id": "scored_0978",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 93,
+      "new": null,
+      "secs": 0.23781208402942866
+    },
+    {
+      "id": "scored_0889",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 97,
+      "new": null,
+      "secs": 0.563089833012782
+    },
+    {
+      "id": "scored_0750",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 99,
+      "new": null,
+      "secs": 0.3280702499905601
+    },
+    {
+      "id": "scored_0524",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 106,
+      "new": null,
+      "secs": 0.24943374999566004
+    },
+    {
+      "id": "scored_0542",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 96,
+      "new": null,
+      "secs": 0.31205091695301235
+    },
+    {
+      "id": "scored_0394",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 113,
+      "new": null,
+      "secs": 0.7854753330466338
+    },
+    {
+      "id": "scored_0267",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 103,
+      "new": null,
+      "secs": 0.4224540000432171
+    },
+    {
+      "id": "scored_0862",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 104,
+      "new": null,
+      "secs": 0.1559362499974668
+    },
+    {
+      "id": "scored_0038",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 136,
+      "new": null,
+      "secs": 0.5593215840053745
+    },
+    {
+      "id": "scored_0502",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 154,
+      "new": null,
+      "secs": 0.33116908301599324
+    },
+    {
+      "id": "scored_0332",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 132,
+      "new": null,
+      "secs": 0.7469753749901429
+    },
+    {
+      "id": "scored_0302",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 115,
+      "new": null,
+      "secs": 0.31807887501781806
+    },
+    {
+      "id": "scored_0013",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 165,
+      "new": null,
+      "secs": 0.3959477919852361
+    },
+    {
+      "id": "scored_0158",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 138,
+      "new": null,
+      "secs": 0.927035957982298
+    },
+    {
+      "id": "scored_0662",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 154,
+      "new": null,
+      "secs": 0.4224017499946058
+    },
+    {
+      "id": "scored_0693",
+      "meta": {
+        "regions": 12,
+        "cp_sat": true,
+        "tried": 12,
+        "wins": 0
+      },
+      "old": 117,
+      "new": null,
+      "secs": 0.2773849159711972
+    }
+  ]
+}
