@@ -1,0 +1,122 @@
+{
+  "cpu_budget_sec": 600,
+  "cpu_sec": 2.405176,
+  "wall_sec": 2.489348291011993,
+  "compare": [
+    {
+      "id": "scored_0010",
+      "legacy_novel_sec": 0.0001,
+      "fast_wall_sec": 0.0003,
+      "fast_states": 5,
+      "fast_limited": false,
+      "fast_templates": 115,
+      "dup_rejected": 0,
+      "novels_truncated": 26
+    },
+    {
+      "id": "scored_0408",
+      "legacy_novel_sec": 0.0003,
+      "fast_wall_sec": 0.0004,
+      "fast_states": 5,
+      "fast_limited": false,
+      "fast_templates": 118,
+      "dup_rejected": 0,
+      "novels_truncated": 51
+    },
+    {
+      "id": "scored_0158",
+      "legacy_novel_sec": 0.0004,
+      "fast_wall_sec": 0.0004,
+      "fast_states": 5,
+      "fast_limited": false,
+      "fast_templates": 126,
+      "dup_rejected": 0,
+      "novels_truncated": 60
+    },
+    {
+      "id": "scored_0544",
+      "legacy_novel_sec": 0.0002,
+      "fast_wall_sec": 0.0004,
+      "fast_states": 5,
+      "fast_limited": false,
+      "fast_templates": 139,
+      "dup_rejected": 0,
+      "novels_truncated": 42
+    },
+    {
+      "id": "scored_0552",
+      "legacy_novel_sec": 0.0011,
+      "fast_wall_sec": 0.0006,
+      "fast_states": 5,
+      "fast_limited": false,
+      "fast_templates": 87,
+      "dup_rejected": 0,
+      "novels_truncated": 119
+    },
+    {
+      "id": "scored_0013",
+      "legacy_novel_sec": 0.0001,
+      "fast_wall_sec": 0.0002,
+      "fast_states": 5,
+      "fast_limited": false,
+      "fast_templates": 99,
+      "dup_rejected": 0,
+      "novels_truncated": 10
+    },
+    {
+      "id": "scored_0214",
+      "legacy_novel_sec": 0.0002,
+      "fast_wall_sec": 0.0003,
+      "fast_states": 5,
+      "fast_limited": false,
+      "fast_templates": 104,
+      "dup_rejected": 0,
+      "novels_truncated": 39
+    },
+    {
+      "id": "scored_0632",
+      "legacy_novel_sec": 0.0002,
+      "fast_wall_sec": 0.0003,
+      "fast_states": 5,
+      "fast_limited": false,
+      "fast_templates": 104,
+      "dup_rejected": 0,
+      "novels_truncated": 41
+    }
+  ],
+  "totals": {
+    "diagnostic": {
+      "attempted": 160,
+      "limited": 3,
+      "states": 6292,
+      "templates": 21360,
+      "dup": 48335,
+      "truncated": 198078,
+      "improved": 0
+    },
+    "stratified": {
+      "attempted": 140,
+      "limited": 5,
+      "states": 4463,
+      "templates": 19407,
+      "dup": 83344,
+      "truncated": 161872,
+      "improved": 0
+    }
+  },
+  "gains": [],
+  "instructions_saved": 0,
+  "manifest_windows": 300,
+  "stratified_ids": [
+    "scored_0485",
+    "scored_0253",
+    "scored_0738",
+    "scored_0669",
+    "scored_0185",
+    "scored_0670",
+    "scored_0725",
+    "scored_0183"
+  ],
+  "note": "A capped window is not proof that no shorter replacement exists.",
+  "gain_programs": []
+}
