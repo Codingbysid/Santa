@@ -28,6 +28,8 @@ def verify_program(
         op, i, j, d = inst
         if op not in ("+", "-", "*", "/"):
             return False, f"Step {step}: invalid op {op}", -1
+        if isinstance(i, bool) or isinstance(j, bool) or isinstance(d, bool):
+            return False, f"Step {step}: boolean register index", -1
         if not (isinstance(i, int) and isinstance(j, int) and isinstance(d, int)):
             return False, f"Step {step}: register indices must be ints", -1
         if not (0 <= i < n_registers and 0 <= j < n_registers and 0 <= d < n_registers):
@@ -65,8 +67,10 @@ def verify_program(
 
 def score_submission(puzzles_csv: str, sub_csv: str) -> int:
     puzzles = {}
+    expected: List[str] = []
     with open(puzzles_csv, "r", encoding="utf-8") as f:
         for row in csv.DictReader(f):
+            expected.append(row["id"])
             puzzles[row["id"]] = (
                 json.loads(row["starting_values"]),
                 json.loads(row["targets"]),
@@ -75,11 +79,21 @@ def score_submission(puzzles_csv: str, sub_csv: str) -> int:
             )
 
     total = 0
-    seen = set()
-    with open(sub_csv, "r", encoding="utf-8") as f:
-        for row in csv.DictReader(f):
-            pid = row["id"]
-            prog_str = row["program"]
+    seen: List[str] = []
+    seen_set = set()
+    with open(sub_csv, "r", encoding="utf-8", newline="") as f:
+        reader = csv.reader(f)
+        header = next(reader, None)
+        if header != ["id", "program"]:
+            raise ValueError(f"header must be exactly id,program in that order, got {header}")
+        for row in reader:
+            if len(row) != 2:
+                raise ValueError(f"row must have exactly 2 columns, got {len(row)}")
+            pid, prog_str = row
+            if pid in seen_set:
+                raise ValueError(f"duplicate id {pid}")
+            if pid not in puzzles:
+                raise ValueError(f"unexpected id {pid}")
             if len(prog_str.encode("utf-8")) > 131072:
                 raise ValueError(f"{pid}: exceeds 128 KiB cell limit")
             prog = json.loads(prog_str)
@@ -88,8 +102,12 @@ def score_submission(puzzles_csv: str, sub_csv: str) -> int:
             if not ok:
                 raise ValueError(f"{pid} INVALID: {msg}")
             total += length
-            seen.add(pid)
+            seen.append(pid)
+            seen_set.add(pid)
 
+    missing = [pid for pid in expected if pid not in seen_set]
+    if missing:
+        raise ValueError(f"missing {len(missing)} id(s), e.g. {missing[:5]}")
     if len(seen) != len(puzzles):
         raise ValueError(f"Expected {len(puzzles)} IDs, got {len(seen)}")
     print(f"VALID SUBMISSION | Total score: {total:,} across {len(seen)} puzzles")

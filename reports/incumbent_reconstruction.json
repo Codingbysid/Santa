@@ -1,0 +1,74 @@
+[
+  {
+    "id": "scored_0010",
+    "incumbent": 170,
+    "reconstructed": 170,
+    "kept_reference": true,
+    "schedule_failure": "heuristic_register_pressure",
+    "peak_live": 48,
+    "schedule_is_proof": false
+  },
+  {
+    "id": "scored_0408",
+    "incumbent": 147,
+    "reconstructed": 147,
+    "kept_reference": false,
+    "schedule_failure": null,
+    "peak_live": 43,
+    "schedule_is_proof": false
+  },
+  {
+    "id": "scored_0158",
+    "incumbent": 138,
+    "reconstructed": 138,
+    "kept_reference": false,
+    "schedule_failure": null,
+    "peak_live": 44,
+    "schedule_is_proof": false
+  },
+  {
+    "id": "scored_0544",
+    "incumbent": 162,
+    "reconstructed": 162,
+    "kept_reference": false,
+    "schedule_failure": null,
+    "peak_live": 42,
+    "schedule_is_proof": false
+  },
+  {
+    "id": "scored_0552",
+    "incumbent": 208,
+    "reconstructed": 208,
+    "kept_reference": true,
+    "schedule_failure": "heuristic_register_pressure",
+    "peak_live": 48,
+    "schedule_is_proof": false
+  },
+  {
+    "id": "scored_0013",
+    "incumbent": 165,
+    "reconstructed": 165,
+    "kept_reference": false,
+    "schedule_failure": null,
+    "peak_live": 42,
+    "schedule_is_proof": false
+  },
+  {
+    "id": "scored_0214",
+    "incumbent": 123,
+    "reconstructed": 123,
+    "kept_reference": false,
+    "schedule_failure": null,
+    "peak_live": 38,
+    "schedule_is_proof": false
+  },
+  {
+    "id": "scored_0632",
+    "incumbent": 171,
+    "reconstructed": 171,
+    "kept_reference": false,
+    "schedule_failure": null,
+    "peak_live": 47,
+    "schedule_is_proof": false
+  }
+]

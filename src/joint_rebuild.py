@@ -27,109 +27,105 @@ ROOT = Path(__file__).resolve().parent.parent
 class Cone:
     remove: Set[int]          # instruction indices removed
     outputs: Set[int]         # values that must be produced (targets + external consumers)
-    boundary_inputs: Set[int] # values available from retained prefix / starts
+    boundary_inputs: Set[int] # values read from producers outside the cut (not free unless they are starts)
     cost: int                 # instructions removed
 
 
-def _producer_map(
+@dataclass
+class DepInst:
+    """One executed instruction and the producers stored in its source registers at that moment."""
+
+    step: int
+    op: str
+    a: int
+    b: int
+    v: int
+    src_a: int  # producing instruction, or -1 for a starting value
+    src_b: int
+
+
+def trace_deps(
     starts: Sequence[int],
     program: Sequence[Sequence],
     nreg: int,
-) -> Tuple[List[Optional[int]], Dict[int, int], List[Recipe]]:
-    """For each instruction index: result value; map value->last producing step."""
+) -> List[DepInst]:
+    """Replay, recording each operand's producer before the destination is overwritten."""
     regs: List[Optional[int]] = [None] * nreg
+    prod: List[int] = [-1] * nreg
     for i, v in enumerate(starts):
+        if i >= nreg:
+            break
         regs[i] = v
-    produced_at: Dict[int, int] = {}
-    recipes: List[Recipe] = []
-    for step, (op, i, j, d) in enumerate(program):
+        prod[i] = -1
+    out: List[DepInst] = []
+    for step, inst in enumerate(program):
+        op, i, j, d = inst
         a, b = regs[i], regs[j]
-        assert a is not None and b is not None
+        if a is None or b is None:
+            break
+        src_a, src_b = prod[i], prod[j]
         v = apply_op(op, a, b)
-        assert v is not None
+        if v is None:
+            break
+        out.append(DepInst(step, op, a, b, v, src_a, src_b))
         regs[d] = v
-        produced_at[v] = step
-        recipes.append((op, a, b, v) if op not in ("+", "*") or a <= b else (op, b, a, v))
-    return regs, produced_at, recipes
+        prod[d] = step
+    return out
 
 
-def _ancestors(step: int, program: Sequence[Sequence], starts: Sequence[int], nreg: int) -> Set[int]:
-    """Instruction indices feeding `step` (inclusive)."""
-    # Replay to get value sources per step
-    regs: List[Optional[int]] = [None] * nreg
-    for i, v in enumerate(starts):
-        regs[i] = v
-    val_src: Dict[int, int] = {}  # value -> producing step (-1 for starts)
-    for i, v in enumerate(starts):
-        val_src[v] = -1
-    step_operands: List[Tuple[int, int]] = []
-    for s, (op, i, j, d) in enumerate(program):
-        a, b = regs[i], regs[j]
-        assert a is not None and b is not None
-        step_operands.append((a, b))
-        v = apply_op(op, a, b)
-        assert v is not None
-        regs[d] = v
-        val_src[v] = s
-
+def _ancestors_from_deps(step: int, deps: Sequence[DepInst]) -> Set[int]:
+    """Instruction indices feeding `step`, using the producer that was live at each read."""
     need = {step}
     seen: Set[int] = set()
     while need:
         s = need.pop()
-        if s in seen or s < 0:
+        if s in seen or s < 0 or s >= len(deps):
             continue
         seen.add(s)
-        a, b = step_operands[s]
-        for x in (a, b):
-            src = val_src.get(x, -1)
-            if src >= 0:
-                need.add(src)
+        e = deps[s]
+        if e.src_a >= 0:
+            need.add(e.src_a)
+        if e.src_b >= 0:
+            need.add(e.src_b)
     return seen
 
 
-def _consumers_outside(
+def _ancestors(step: int, program: Sequence[Sequence], starts: Sequence[int], nreg: int) -> Set[int]:
+    deps = trace_deps(starts, program, nreg)
+    return _ancestors_from_deps(step, deps)
+
+
+def _cut_boundary(
     remove: Set[int],
-    program: Sequence[Sequence],
-    starts: Sequence[int],
+    deps: Sequence[DepInst],
     targets: Sequence[int],
-    nreg: int,
-) -> Set[int]:
-    """Values produced inside remove that are consumed by retained instructions or are targets."""
-    regs: List[Optional[int]] = [None] * nreg
-    for i, v in enumerate(starts):
-        regs[i] = v
-    step_val: List[int] = []
-    for s, (op, i, j, d) in enumerate(program):
-        a, b = regs[i], regs[j]
-        v = apply_op(op, a, b)
-        assert v is not None
-        regs[d] = v
-        step_val.append(v)
+) -> Tuple[Set[int], Set[int]]:
+    """Boundary inputs are values read from producers outside the cut.
 
-    inside_vals = {step_val[s] for s in remove}
-    needed: Set[int] = set(targets) & inside_vals
-
-    for s, (op, i, j, d) in enumerate(program):
-        if s in remove:
+    Outputs are targets written inside the cut and values that a retained
+    instruction actually reads from a removed producer. Values computed outside
+    the cut are not treated as free inputs.
+    """
+    target_set = set(targets)
+    inputs: Set[int] = set()
+    outputs: Set[int] = set()
+    for e in deps:
+        if e.step not in remove:
             continue
-        # Re-read operand values at this step via a full replay is expensive;
-        # use cumulative: operands are whatever regs hold — re-simulate lightly
-    # Accurate pass: replay and check retained steps' operands
-    regs = [None] * nreg
-    for i, v in enumerate(starts):
-        regs[i] = v
-    for s, (op, i, j, d) in enumerate(program):
-        a, b = regs[i], regs[j]
-        assert a is not None and b is not None
-        if s not in remove:
-            if a in inside_vals:
-                needed.add(a)
-            if b in inside_vals:
-                needed.add(b)
-        v = apply_op(op, a, b)
-        assert v is not None
-        regs[d] = v
-    return needed
+        if e.src_a not in remove:
+            inputs.add(e.a)
+        if e.src_b not in remove:
+            inputs.add(e.b)
+        if e.v in target_set:
+            outputs.add(e.v)
+    for e in deps:
+        if e.step in remove:
+            continue
+        if e.src_a in remove:
+            outputs.add(deps[e.src_a].v)
+        if e.src_b in remove:
+            outputs.add(deps[e.src_b].v)
+    return inputs, outputs
 
 
 def select_joint_groups(
@@ -145,45 +141,35 @@ def select_joint_groups(
     if len(tg) < min_k:
         return []
 
-    _, produced_at, _ = _producer_map(starts, program, nreg)
+    deps = trace_deps(starts, program, nreg)
+    # First instruction that writes each target, in execution order.
+    first_prod: Dict[int, int] = {}
+    for e in deps:
+        if e.v in tg and e.v not in first_prod:
+            first_prod[e.v] = e.step
     target_steps = []
     for t in tg:
-        if t not in produced_at:
+        if t not in first_prod:
             continue
-        target_steps.append((t, produced_at[t], _ancestors(produced_at[t], program, starts, nreg)))
+        step = first_prod[t]
+        target_steps.append((t, step, _ancestors_from_deps(step, deps)))
 
     cones: List[Cone] = []
     n = len(target_steps)
     for i in range(n):
         for k in range(min_k, min(max_k, n - i) + 1):
             group = target_steps[i : i + k]
-            # Also try combinations with high ancestor overlap
             remove: Set[int] = set()
             for _, _, anc in group:
                 remove |= anc
             if len(remove) < 4:
                 continue
-            outs = _consumers_outside(remove, program, starts, targets, nreg)
-            # Boundary: values from starts + produced outside remove
-            regs: List[Optional[int]] = [None] * nreg
-            for si, v in enumerate(starts):
-                regs[si] = v
-            boundary = set(starts)
-            for s, (op, a, b, d) in enumerate(program):
-                va, vb = regs[a], regs[b]
-                assert va is not None and vb is not None
-                vv = apply_op(op, va, vb)
-                assert vv is not None
-                regs[d] = vv
-                if s not in remove:
-                    boundary.add(vv)
-            # Boundary must not depend on removed nodes — filter outs that aren't reachable
-            # Reject if any required output has no recipe path from boundary using pool later
+            inputs, outs = _cut_boundary(remove, deps, targets)
             cones.append(
                 Cone(
                     remove=set(remove),
                     outputs=set(outs),
-                    boundary_inputs=set(boundary),
+                    boundary_inputs=set(inputs),
                     cost=len(remove),
                 )
             )
@@ -236,48 +222,97 @@ def _cross_recipes(values: Set[int], vlim: int) -> Set[Recipe]:
     return out
 
 
+def _norm_recipe(op: str, a: int, b: int, v: int) -> Recipe:
+    if op in ("+", "*") and a > b:
+        a, b = b, a
+    return (op, a, b, v)
+
+
+def _one_step_helper(w: int, vs: Sequence[int], present: Set[int], vlim: int) -> Optional[Recipe]:
+    """Cheapest one-instruction construction of w from values already available."""
+    if w < 1 or w > vlim or w in present:
+        return None
+    for a in vs:
+        b = w - a
+        if b in present and b >= 1 and a <= b:
+            return ("+", a, b, w)
+        if a > w and (a - w) in present:
+            return ("-", a, a - w, w)
+        if a >= 2 and w % a == 0:
+            b = w // a
+            if b in present and b >= a:
+                return ("*", a, b, w)
+        if a > w and w != 0 and a % w == 0:
+            b = a // w
+            if b in present and b != w:
+                return ("/", a, b, w)
+    return None
+
+
 def bridge_recipes(
     values: Set[int],
     outputs: Set[int],
     vlim: int,
     max_new: int = 40,
 ) -> Set[Recipe]:
-    """Propose a new helper w = a op b only when some required value is w op c.
+    """Helper-and-consumer bundles that reach a required output.
 
-    Unused helpers are not emitted. This is candidate generation, separate from
-    selecting recipes already in the pool.
+    A new value is emitted only together with a legal use that produces an
+    output (or another kept value). Unused helpers are not returned.
     """
-    vs = [v for v in sorted(values) if 1 <= v <= vlim][:60]
-    S = set(vs)
-    goals = [g for g in outputs if g not in S or True]
-    goals = [g for g in outputs if 1 <= g <= vlim]
+    vs = [v for v in sorted(values) if 1 <= v <= vlim][:48]
+    present = set(vs)
+    goals = [g for g in sorted(outputs) if 1 <= g <= vlim][:24]
+    # Rank bundles by how many outputs share the helper, then by smaller helper.
+    uses: Dict[int, List[Recipe]] = {}
+    helpers: Dict[int, Recipe] = {}
+    goal_hits: Dict[int, Set[int]] = collections.defaultdict(set)
+
+    def add_use(w: int, helper: Recipe, use: Recipe, goal: int) -> None:
+        if w in present or w < 1 or w > vlim:
+            return
+        helpers[w] = helper
+        uses.setdefault(w, [])
+        if use not in uses[w]:
+            uses[w].append(use)
+        goal_hits[w].add(goal)
+
+    for goal in goals:
+        for c in vs:
+            specs: List[Tuple[int, Recipe]] = []
+            if goal > c:
+                w = goal - c
+                specs.append((w, _norm_recipe("+", w, c, goal)))
+            if c >= 2 and goal % c == 0:
+                w = goal // c
+                specs.append((w, _norm_recipe("*", w, c, goal)))
+            if goal + c <= vlim:
+                w = goal + c
+                specs.append((w, ("-", w, c, goal)))
+            if c > goal:
+                w = c - goal
+                specs.append((w, ("-", c, w, goal)))
+            if c >= 2 and goal * c <= vlim:
+                w = goal * c
+                specs.append((w, ("/", w, c, goal)))
+            if goal >= 2 and c % goal == 0:
+                w = c // goal
+                if w != goal:
+                    specs.append((w, ("/", c, w, goal)))
+            for w, use in specs:
+                if w in present or w == goal or w == c:
+                    continue
+                helper = _one_step_helper(w, vs, present, vlim)
+                if helper is None:
+                    continue
+                add_use(w, helper, use, goal)
+
+    ranked = sorted(helpers, key=lambda w: (-len(goal_hits[w]), w))
     out: Set[Recipe] = set()
-    # w = a+b or a*b, and goal = w+c, w*c, or w is itself produced and goal = w - c / etc.
-    for i, a in enumerate(vs):
-        for b in vs[i:]:
-            proposals = []
-            s = a + b
-            if 1 <= s <= vlim and s not in S:
-                aa, bb = (a, b) if a <= b else (b, a)
-                proposals.append((("+", aa, bb, s), s))
-            m = a * b
-            if 1 <= m <= vlim and m not in S and m != a and m != b:
-                aa, bb = (a, b) if a <= b else (b, a)
-                proposals.append((("*", aa, bb, m), m))
-            for helper, w in proposals:
-                if len(out) >= max_new * 2:
-                    return out
-                for c in vs:
-                    for op, res in (("+", w + c), ("*", w * c)):
-                        if res in outputs and 1 <= res <= vlim:
-                            ccw = (w, c) if w <= c else (c, w)
-                            use = (op, ccw[0], ccw[1], res)
-                            out.add(helper)
-                            out.add(use)
-                            break
-                    else:
-                        continue
-                    break
+    for w in ranked[:max_new]:
+        out.add(helpers[w])
+        for use in uses.get(w, []):
+            out.add(use)
     return out
 
 
@@ -312,9 +347,15 @@ def schedule_recipes(
     vlim: int,
     diag: Optional[dict] = None,
 ) -> Optional[List[List]]:
-    """List-schedule chosen value recipes into registers; reject cycles / pressure."""
+    """List-schedule recipes. A failure is a heuristic miss, not a proof the graph needs more registers.
+
+    Dead results, including completed targets with no later reader, are released
+    after the instruction that produces them. The incumbent program is never
+    modified here; callers keep it when this returns None.
+    """
+    if diag is not None:
+        diag["schedule_is_proof"] = False
     sset = set(starts)
-    # Kahn topo
     indeg = {v: 0 for v in chosen}
     children: Dict[int, List[int]] = collections.defaultdict(list)
     for v, (op, a, b, _) in chosen.items():
@@ -324,62 +365,113 @@ def schedule_recipes(
                 children[o].append(v)
             elif o not in sset and o not in chosen:
                 _bump(diag, "missing_deps")
+                if diag is not None:
+                    diag["schedule_failure"] = "missing_dependency"
                 return None
+    use_left: Dict[int, int] = collections.Counter()
+    for v, (op, a, b, _) in chosen.items():
+        use_left[a] += 1
+        if b != a:
+            use_left[b] += 1
     ready = [v for v, d in indeg.items() if d == 0]
     order: List[int] = []
     while ready:
-        ready.sort()
+        def score(v: int) -> Tuple[int, int, int]:
+            _op, a, b, _ = chosen[v]
+            frees = 1 if use_left[a] == 1 else 0
+            if b != a and use_left[b] == 1:
+                frees += 1
+            return (-frees, -len(children[v]), v)
+
+        ready.sort(key=score)
         v = ready.pop(0)
         order.append(v)
-        for u in children.get(v, []):
+        _op, a, b, _ = chosen[v]
+        use_left[a] -= 1
+        if b != a:
+            use_left[b] -= 1
+        for u in children[v]:
             indeg[u] -= 1
             if indeg[u] == 0:
                 ready.append(u)
     if len(order) != len(chosen):
         _bump(diag, "cycles_rejected")
-        return None  # cycle
+        if diag is not None:
+            diag["schedule_failure"] = "cycle"
+        return None
+
+    last_read: Dict[int, int] = {}
+    for k, v in enumerate(order):
+        _, a, b, _ = chosen[v]
+        last_read[a] = k
+        last_read[b] = k
 
     reg_of: Dict[int, int] = {}
     occ: List[Optional[int]] = [None] * nreg
     for i, s in enumerate(starts):
+        if i >= nreg:
+            break
+        occ[i] = s
         if s not in reg_of:
             reg_of[s] = i
-            occ[i] = s
 
-    # Last-use for freeing
-    last_use = {s: -1 for s in starts}
-    for k, v in enumerate(order):
-        _, a, b, _ = chosen[v]
-        last_use[a] = k
-        last_use[b] = k
-        last_use[v] = k
+    def release_value(val: int) -> None:
+        for r, occupant in enumerate(occ):
+            if occupant == val:
+                occ[r] = None
+        reg_of.pop(val, None)
 
+    for s in set(starts):
+        if s not in last_read:
+            release_value(s)
+
+    def occupied() -> int:
+        return sum(1 for x in occ if x is not None)
+
+    peak = occupied()
     prog: List[List] = []
+
+    def fail(kind: str) -> None:
+        _bump(diag, "register_failures")
+        if diag is not None:
+            diag["schedule_failure"] = kind
+            diag["peak_live"] = peak
+
     for k, v in enumerate(order):
         op, a, b, _vv = chosen[v]
         if a not in reg_of or b not in reg_of:
-            _bump(diag, "register_failures")
+            fail("heuristic_register_pressure")
             return None
         ra, rb = reg_of[a], reg_of[b]
         if occ[ra] != a or occ[rb] != b:
-            _bump(diag, "register_failures")
+            fail("heuristic_register_pressure")
             return None
-        if last_use.get(a) == k:
-            occ[ra] = None
-        if last_use.get(b) == k and rb != ra:
-            occ[rb] = None
+        # Sources have been read. Free them only on their final use, including a==b.
+        if last_read.get(a, -1) == k:
+            release_value(a)
+        if b != a and last_read.get(b, -1) == k:
+            release_value(b)
         try:
             d = occ.index(None)
         except ValueError:
-            _bump(diag, "register_failures")
+            fail("heuristic_register_pressure")
             return None
-        # Exact arithmetic check
         res = apply_op(op, a, b)
         if res is None or res != v or res < 1 or res > vlim:
+            if diag is not None:
+                diag["schedule_failure"] = "arithmetic"
+                diag["peak_live"] = peak
             return None
         prog.append([op, ra, rb, d])
         reg_of[v] = d
         occ[d] = v
+        peak = max(peak, occupied())
+        # A result with no later reader, including a finished target, does not stay live.
+        if last_read.get(v, -1) <= k:
+            release_value(v)
+    if diag is not None:
+        diag["peak_live"] = peak
+        diag["schedule_failure"] = None
     return prog
 
 
@@ -401,7 +493,7 @@ def greedy_rebuild(
         return []
 
     by_v: Dict[int, List[Recipe]] = collections.defaultdict(list)
-    for r in recipes:
+    for r in sorted(recipes, key=lambda rec: (rec[0], rec[1], rec[2], rec[3])):
         op, a, b, v = r
         if v in sset or v == a or v == b:
             continue
@@ -485,6 +577,53 @@ def splice_program(
     return rebuilt
 
 
+def reconstruct_incumbent(
+    starts: Sequence[int],
+    targets: Sequence[int],
+    vlim: int,
+    nreg: int,
+    program: Sequence[Sequence],
+) -> Tuple[List[List], dict]:
+    """Schedule the incumbent recipe DAG. On heuristic failure, return the original program."""
+    diag: dict = {"schedule_is_proof": False, "kept_reference": False}
+    deps = trace_deps(starts, program, nreg)
+    sset = set(starts)
+    first: Dict[int, Recipe] = {}
+    for e in deps:
+        if e.v in sset or e.v in first:
+            continue
+        first[e.v] = _norm_recipe(e.op, e.a, e.b, e.v)
+    chosen: Dict[int, Recipe] = {}
+    stack = [t for t in targets if t not in sset]
+    seen: Set[int] = set()
+    while stack:
+        v = stack.pop()
+        if v in seen or v in sset:
+            continue
+        seen.add(v)
+        rec = first.get(v)
+        if rec is None:
+            diag["schedule_failure"] = "dependency_extraction"
+            diag["kept_reference"] = True
+            return [list(inst) for inst in program], diag
+        chosen[v] = rec
+        stack.extend([rec[1], rec[2]])
+    prog = schedule_recipes(starts, chosen, nreg, vlim, diag=diag)
+    if prog is None:
+        diag["kept_reference"] = True
+        return [list(inst) for inst in program], diag
+    ok, _, length = verify_program(list(starts), list(targets), vlim, prog, nreg)
+    if not ok:
+        diag["schedule_failure"] = "replay"
+        diag["kept_reference"] = True
+        return [list(inst) for inst in program], diag
+    diag["reconstructed_length"] = length
+    diag["kept_reference"] = length > len(program)
+    if length > len(program):
+        return [list(inst) for inst in program], diag
+    return prog, diag
+
+
 def improve_puzzle(
     starts: List[int],
     targets: List[int],
@@ -493,6 +632,7 @@ def improve_puzzle(
     program: List[List],
     variant_programs: Sequence[List[List]],
     time_limit: float = 8.0,
+    use_bridges: bool = True,
 ) -> Tuple[Optional[List[List]], dict]:
     t0 = time.perf_counter()
     diag: Dict[str, int] = {}
@@ -528,9 +668,13 @@ def improve_puzzle(
         rest = sorted(global_values - keep)
         global_values = keep | set(rest[: max(0, 180 - len(keep))])
     cross0 = _cross_recipes(global_values, vlim)
+    bridges0: Set[Recipe] = set()
+    if use_bridges:
+        bridges0 = bridge_recipes(global_values, set(targets), vlim, max_new=24)
+        _bump(diag, "bridge_recipes", len(bridges0))
     consider(
         greedy_rebuild(
-            starts, set(targets), set(starts), set(pool_base) | cross0,
+            starts, set(targets), set(starts), set(pool_base) | cross0 | bridges0,
             nreg, vlim, budget=best_len - 1, diag=diag,
         )
     )
@@ -544,8 +688,12 @@ def improve_puzzle(
             rest = sorted(values - keep)
             values = keep | set(rest[: max(0, 140 - len(keep))])
         cross = _cross_recipes(values, vlim)
-        helpers = _bounded_helpers(values, vlim, max_new=60)
-        new_helper_vals = {r[3] for r in helpers} - values
+        helpers: Set[Recipe] = set()
+        if use_bridges:
+            helpers = bridge_recipes(
+                values, set(cone.outputs) | set(targets), vlim, max_new=24
+            )
+        new_helper_vals = {r[3] for r in helpers if r[3] not in values}
         alt = (var_recipes | cross) - inc_recipes
         regions.append(
             {
@@ -556,19 +704,12 @@ def improve_puzzle(
                 "new_helpers": len(new_helper_vals),
             }
         )
+        # Only starts are free. Boundary inputs that are not starts must be built.
         recipes = set(pool_base) | cross | helpers
-        rebuild = greedy_rebuild(
-            starts, cone.outputs, cone.boundary_inputs, recipes,
-            nreg, vlim, budget=max(0, cone.cost - 1), diag=diag,
-        )
         cand = greedy_rebuild(
-            starts, set(targets), set(starts), recipes,
+            starts, set(targets) | set(cone.outputs), set(starts), recipes,
             nreg, vlim, budget=best_len - 1, diag=diag,
         )
-        if cand is None and rebuild is not None:
-            cand = splice_program(
-                program, cone.remove, rebuild, starts, targets, vlim, nreg
-            )
         consider(cand)
 
     meta = {

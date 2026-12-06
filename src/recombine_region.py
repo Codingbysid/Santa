@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import hashlib
 import json
 import time
 import warnings
@@ -19,6 +20,7 @@ from src.archive import VariantArchive
 from src.joint_rebuild import (
     _cross_recipes,
     _pool_recipes,
+    bridge_recipes,
     greedy_rebuild,
     schedule_recipes,
     select_joint_groups,
@@ -40,6 +42,24 @@ MAX_RECIPES_PER_VALUE = 6
 MAX_CP_VALUES = 220
 
 
+def _recipe_key(r: Recipe) -> Tuple:
+    return (r[0], r[1], r[2], r[3])
+
+
+def _rank_recipes(recs: Sequence[Recipe], hint: Optional[Recipe]) -> List[Recipe]:
+    """Deterministic order: incumbent recipe, then a different op, then cheaper operands."""
+
+    def key(r: Recipe) -> Tuple:
+        return (
+            0 if hint is not None and r == hint else 1,
+            0 if hint is not None and r[0] != hint[0] else 1,
+            r[1] + r[2],
+            _recipe_key(r),
+        )
+
+    return sorted(recs, key=key)
+
+
 def cp_sat_recombine(
     starts: Sequence[int],
     targets: Sequence[int],
@@ -50,6 +70,8 @@ def cp_sat_recombine(
     hint_prog: Optional[Sequence[Sequence]] = None,
     diag: Optional[dict] = None,
     cross: bool = True,
+    max_recipes_per_value: int = MAX_RECIPES_PER_VALUE,
+    max_values: int = MAX_CP_VALUES,
 ) -> Optional[List[List]]:
     """Solve the encoded pool only. OPTIMAL is optimal for that pool, not for all programs."""
     t0 = time.perf_counter()
@@ -83,44 +105,102 @@ def cp_sat_recombine(
         recipes |= _cross_recipes(values, vlim)
 
     rec_by_v: Dict[int, List[Recipe]] = collections.defaultdict(list)
-    for r in recipes:
+    generated = 0
+    for r in sorted(recipes, key=_recipe_key):
         op, a, b, v = r
         if v in sset or v == a or v == b:
             continue
         if a < 1 or b < 1 or v < 1 or v > vlim:
             continue
         rec_by_v[v].append(r)
+        generated += 1
 
-    # Hint recipes must survive the per-value cap; otherwise the model can
-    # drop the only acyclic construction and become infeasible.
+    # Incumbent recipes in execution order. The first write of each value is the
+    # construction we preserve; a later recompute is not substituted for it.
     hr: Dict[int, Recipe] = {}
-    need_hint: Set[int] = set()
+    hint_order: List[int] = []
     if hint_prog is not None:
-        rs = recipe_set(starts, hint_prog, nreg)
-        if rs:
-            for op, a, b, v in rs:
-                hr.setdefault(v, (op, a, b, v))
-            stack = list(T)
-            while stack:
-                v = stack.pop()
-                if v in need_hint or v in sset:
-                    continue
-                need_hint.add(v)
-                if v in hr:
-                    _, a, b, _ = hr[v]
-                    stack.extend([a, b])
+        regs: List[Optional[int]] = [None] * nreg
+        for i, val in enumerate(starts):
+            if i < nreg:
+                regs[i] = val
+        for op, i, j, d in hint_prog:
+            a, b = regs[i], regs[j]
+            if a is None or b is None:
+                break
+            if op == "+":
+                v = a + b
+            elif op == "-":
+                v = a - b if a > b else None
+            elif op == "*":
+                v = a * b
+            elif op == "/":
+                v = a // b if b and a % b == 0 else None
+            else:
+                v = None
+            if v is None:
+                break
+            regs[d] = v
+            if v not in sset and v not in hr:
+                aa, bb = (a, b)
+                if op in ("+", "*") and aa > bb:
+                    aa, bb = bb, aa
+                hr[v] = (op, aa, bb, v)
+                hint_order.append(v)
 
+    need_hint: Set[int] = set()
+    stack = list(T)
+    while stack:
+        v = stack.pop()
+        if v in need_hint or v in sset:
+            continue
+        need_hint.add(v)
+        if v in hr:
+            _, a, b, _ = hr[v]
+            stack.extend([a, b])
+    # Stable execution order filtered to the target closure.
+    hint_closure = [v for v in hint_order if v in need_hint]
+
+    removed = 0
     for v in list(rec_by_v):
-        recs = rec_by_v[v]
         hint = hr.get(v)
-        if hint is not None:
-            recs = [hint] + [r for r in recs if r != hint]
-        rec_by_v[v] = recs[:MAX_RECIPES_PER_VALUE]
+        ranked = _rank_recipes(rec_by_v[v], hint)
+        # Keep the hint and any helper/consumer pair already adjacent in the ranking.
+        if hint is not None and hint not in ranked:
+            ranked = [hint] + ranked
+        kept = ranked[: max(1, max_recipes_per_value)]
+        removed += len(rec_by_v[v]) - len(kept)
+        rec_by_v[v] = kept
 
-    V = list(need_hint)
-    extras = [v for v in rec_by_v if v not in need_hint]
-    V.extend(extras[: max(0, MAX_CP_VALUES - len(V))])
-    V = [v for v in V if v in rec_by_v]
+    V = [v for v in hint_closure if v in rec_by_v]
+    extras = sorted(v for v in rec_by_v if v not in set(V))
+    room = max(0, max_values - len(V))
+    V.extend(extras[:room])
+    dropped_values = [v for v in extras[room:]]
+    # Drop recipes whose operands were removed by the value cap, but never drop
+    # the incumbent recipe if both of its operands are starts or retained.
+    retained_recipes: List[Recipe] = []
+    vset = set(V)
+    for v in V:
+        kept_r = []
+        for r in rec_by_v[v]:
+            _op, a, b, _vv = r
+            if (a in sset or a in vset) and (b in sset or b in vset):
+                kept_r.append(r)
+            else:
+                removed += 1
+        if not kept_r and v in hr:
+            kept_r = [hr[v]]
+        rec_by_v[v] = kept_r
+        retained_recipes.extend(kept_r)
+    pool_blob = "\n".join(f"{op},{a},{b},{v}" for op, a, b, v in sorted(retained_recipes, key=_recipe_key))
+    pool_hash = hashlib.sha256(pool_blob.encode()).hexdigest()[:16]
+    if diag is not None:
+        diag["recipes_generated"] = generated
+        diag["recipes_retained"] = len(retained_recipes)
+        diag["recipes_removed_by_cap"] = removed
+        diag["values_removed_by_cap"] = len(dropped_values)
+        diag["pool_hash"] = pool_hash
     missing_targets = [t for t in T if t not in rec_by_v]
     if missing_targets:
         return finish(None, cp_status="missing_target", cp_missing_targets=len(missing_targets), cp_values=len(V))
@@ -190,8 +270,14 @@ def cp_sat_recombine(
             "cp_best_bound": bound,
             "cp_values": len(V),
             "cp_optimal_for_encoded_pool": status_name == "OPTIMAL",
+            "pool_hash": pool_hash,
+            "recipes_generated": generated,
+            "recipes_retained": len(retained_recipes),
+            "recipes_removed_by_cap": removed,
         }
         if st not in (cp_model.OPTIMAL, cp_model.FEASIBLE):
+            info["recipes_selected"] = 0
+            info["new_recipes_selected"] = 0
             return finish(None, **info)
 
         value = getattr(solver, "value", None) or solver.Value
@@ -202,12 +288,20 @@ def cp_sat_recombine(
                     if value(y):
                         chosen[v] = r
                         break
+        new_selected = [r for v, r in chosen.items() if hr.get(v) != r]
+        info["recipes_selected"] = len(chosen)
+        info["new_recipes_selected"] = len(new_selected)
+        # Objective counts values, which is not an executable instruction count
+        # when a value must be recomputed or the schedule needs extra moves.
+        info["objective_is_value_count"] = True
         prog = schedule_recipes(list(starts), chosen, nreg, vlim, diag=diag)
         if prog is None:
-            info["cp_schedule"] = "failed"
+            info["cp_schedule"] = "heuristic_register_pressure"
+            info["peak_live"] = diag.get("peak_live") if diag is not None else None
         else:
             info["cp_schedule"] = "ok"
             info["cp_scheduled_len"] = len(prog)
+            info["peak_live"] = diag.get("peak_live") if diag is not None else None
         return finish(prog, **info)
 
 
@@ -219,6 +313,9 @@ def improve_puzzle(
     program: List[List],
     variant_programs: Sequence[List[List]],
     time_limit: float = 10.0,
+    use_bridges: bool = True,
+    max_recipes_per_value: int = MAX_RECIPES_PER_VALUE,
+    max_values: int = MAX_CP_VALUES,
 ) -> Tuple[Optional[List[List]], dict]:
     t0 = time.perf_counter()
     diag: Dict[str, int] = {}
@@ -229,10 +326,14 @@ def improve_puzzle(
     inc = _pool_recipes(starts, [program], nreg)
     var = _pool_recipes(starts, list(variant_programs), nreg) if variant_programs else set()
     pool = inc | var
-    cross = _cross_recipes(
-        {r[3] for r in pool} | {r[1] for r in pool} | {r[2] for r in pool} | set(starts) | set(targets),
-        vlim,
+    value_universe = (
+        {r[3] for r in pool} | {r[1] for r in pool} | {r[2] for r in pool} | set(starts) | set(targets)
     )
+    cross = _cross_recipes(value_universe, vlim)
+    bridges: Set[Recipe] = set()
+    if use_bridges:
+        bridges = bridge_recipes(value_universe, set(targets), vlim, max_new=24)
+    pool = pool | cross | bridges
     regions = []
 
     def consider(cand: Optional[List[List]]) -> None:
@@ -249,7 +350,7 @@ def improve_puzzle(
 
     consider(
         greedy_rebuild(
-            starts, set(targets), set(starts), pool | cross,
+            starts, set(targets), set(starts), pool,
             nreg, vlim, budget=len(program) - 1, diag=diag,
         )
     )
@@ -259,8 +360,10 @@ def improve_puzzle(
         cp_diag: Dict[str, object] = {}
         consider(
             cp_sat_recombine(
-                starts, targets, pool, nreg, vlim, min(rem * 0.5, 3.0),
+                starts, targets, pool, nreg, vlim, max(0.4, rem),
                 hint_prog=program, diag=cp_diag,
+                max_recipes_per_value=max_recipes_per_value,
+                max_values=max_values,
             )
         )
         cp_logs.append(cp_diag)
@@ -292,7 +395,7 @@ def improve_puzzle(
         "removable_ops_sum": sum(r["removable_ops"] for r in regions),
         "boundary_outputs_sum": sum(r["boundary_outputs"] for r in regions),
         "alt_recipes": len(var - inc),
-        "new_helpers": 0,
+        "new_helpers": len(bridges),
         "cheaper_before_schedule": diag.get("cheaper_before_schedule", 0),
         "not_cheaper": diag.get("not_cheaper", 0),
         "cycles_rejected": diag.get("cycles_rejected", 0),
