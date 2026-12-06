@@ -1,0 +1,13 @@
+joint rebuild: 60 puzzles, 3.0s each
+  [10/60] … no gain (ops_saved=0)
+  [20/60] … no gain (ops_saved=0)
+  [30/60] … no gain (ops_saved=0)
+  [40/60] … no gain (ops_saved=0)
+  [50/60] … no gain (ops_saved=0)
+  [60/60] … no gain (ops_saved=0)
+{
+  "before": 125190,
+  "after": 125190,
+  "improved": 0,
+  "ops_saved": 0
+}

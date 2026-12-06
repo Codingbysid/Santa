@@ -1,0 +1,12 @@
+ortools=True puzzles=40 time/puzzle=4.0s
+  [10/40] … no gain yet (ops_saved=0)
+  [20/40] … no gain yet (ops_saved=0)
+  [30/40] … no gain yet (ops_saved=0)
+  [40/40] … no gain yet (ops_saved=0)
+{
+  "before": 125190,
+  "after": 125190,
+  "improved": 0,
+  "ops_saved": 0,
+  "ortools": true
+}

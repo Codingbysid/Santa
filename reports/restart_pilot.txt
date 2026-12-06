@@ -1,0 +1,12 @@
+Pilot: 60 puzzles | harvest 3.0s | search 6.8s × 240 | budget≈1800s CPU | jobs=4
+Archive after harvest: {'puzzles_with_variants': 60, 'total_variants': 88, 'unique_structural_keys': 88, 'mean_variants_per_puzzle': 1.4666666666666666, 'mean_length': 117.26136363636364} | alts: 28/60
+
+=== Restart pilot summary ===
+Wall time: 7.5 min | Engine time: 30.0 CPU-min
+Arm A (incumbent): improved=0 saved=0 ok=106 fail=14
+Arm B (alts):      improved=0 saved=0 ok=103 fail=17
+Archive: {'puzzles_with_variants': 60, 'total_variants': 179, 'unique_structural_keys': 179, 'mean_variants_per_puzzle': 2.9833333333333334, 'mean_length': 118.20670391061452}
+Ops saved: 0 | per CPU-hour: 0.0
+Score: 125190 -> 125190
+Both arms yielded zero improvement — proceed to joint reconstruction.
+Wrote reports/restart_pilot.json
