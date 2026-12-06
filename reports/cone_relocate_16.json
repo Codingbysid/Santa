@@ -1,0 +1,26 @@
+{
+  "scope": "manifest16",
+  "puzzles": 16,
+  "apply": true,
+  "max_resynth_ops": 3,
+  "cpu_sec": 8.777573000000002,
+  "wall_sec": 8.885083000001032,
+  "total_non_start_targets": 445,
+  "out0_targets": 345,
+  "k_ge_2": 251,
+  "k_ge_3": 142,
+  "k_ge_4": 82,
+  "k_distribution": {
+    "1": 94,
+    "2": 109,
+    "3": 60,
+    "4": 43,
+    "5": 25,
+    "6": 12,
+    "7": 2
+  },
+  "cones_checked": 251,
+  "puzzles_improved": 0,
+  "verified_instructions_saved": 0,
+  "gains": []
+}

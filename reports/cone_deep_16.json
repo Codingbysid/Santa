@@ -1,0 +1,31 @@
+{
+  "scope": "manifest16",
+  "puzzles": 16,
+  "apply": true,
+  "deep": true,
+  "min_cone_k": 5,
+  "max_resynth_ops": 6,
+  "beam_width": 48,
+  "max_deep_steps": 24,
+  "cpu_sec": 6.558443,
+  "wall_sec": 6.5875806249678135,
+  "total_non_start_targets": 445,
+  "out0_targets": 345,
+  "k_ge_2": 251,
+  "k_ge_3": 142,
+  "k_ge_4": 82,
+  "k_ge_5": 39,
+  "k_distribution": {
+    "1": 94,
+    "2": 109,
+    "3": 60,
+    "4": 43,
+    "5": 25,
+    "6": 12,
+    "7": 2
+  },
+  "cones_checked": 39,
+  "puzzles_improved": 0,
+  "verified_instructions_saved": 0,
+  "gains": []
+}
