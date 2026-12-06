@@ -1,0 +1,14 @@
+{
+  "id": "scored_0214",
+  "incumbent": 123,
+  "pool": "incumbent + archived variants + cross recipes + helper bundles",
+  "time_limit_sec": 12,
+  "status": "FEASIBLE",
+  "objective": 123.0,
+  "bound": 108.0,
+  "optimal_for_encoded_pool_only": false,
+  "scheduled_verified_length": 123,
+  "instructions_saved": 0,
+  "wall_sec": 12.03,
+  "interpretation": "A bound below the incumbent means the solver has not finished. It is not a program and not evidence that a solution of that length exists."
+}

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import csv
 import json
 import tempfile
 from pathlib import Path
@@ -50,12 +51,17 @@ def test_duplicate_ids_keep_shortest_valid(tmp_path: Path):
     long_prog = good["program"] + [["+", 0, 0, 10]]  # likely invalid or longer
     # Ensure long_prog verifies or craft two copies of good with padding that still verifies is hard;
     # instead write two rows: one good, one invalid
+    # csv.reader splits on every comma. The program cell has to be a quoted CSV
+    # field; concatenating raw JSON onto the line makes every row look invalid.
+    # The importer is right to reject that. This fixture quotes the field.
     csv_path = tmp_path / "dup.csv"
-    with open(csv_path, "w", encoding="utf-8") as f:
-        f.write("id,program\n")
-        f.write(f"{pid},{json.dumps(good['program'])}\n")
-        f.write(f'{pid},{json.dumps([["?", 0, 0, 0]])}\n')
-        f.write(f"{pid},{json.dumps(good['program'])}\n")
+    invalid = [["?", 0, 0, 0]]
+    with open(csv_path, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "program"])
+        w.writerow([pid, json.dumps(good["program"])])
+        w.writerow([pid, json.dumps(invalid)])
+        w.writerow([pid, json.dumps(good["program"])])
     cmap, rep = load_candidates_from_csv(csv_path, mgr, "test")
     assert pid in cmap
     assert cmap[pid][1] == good["length"]
